@@ -1,0 +1,80 @@
+{
+"id":"en","no":2,"name":"English","nameEn":"English","color":"#7cc4ff","icon":"en","lang":"en",
+"topics":[
+ {"id":"en.alphabet","name":"Alphabet","icon":"🔠","gen":["letterCaseEn"]},
+ {"id":"en.phonics","name":"Phonics","icon":"🔊","gen":["firstLetterEn"]},
+ {"id":"en.vocab","name":"Vocabulary","icon":"🍎","gen":["pictureWordEn"]},
+ {"id":"en.spelling","name":"Spelling","icon":"✏️","gen":["spellEn"]},
+ {"id":"en.listening","name":"Listening","icon":"👂","gen":["listenEn"]},
+ {"id":"en.speaking","name":"Speaking","icon":"🎤","gen":["voiceEn"]},
+ {"id":"en.reading","name":"Reading","icon":"📖","bank":[
+  {"l":1,"q":"I see a cat. What do I see?","a":"🐱","x":["🐶","🐟"],"h":"Find the last word: cat.","w":"C-A-T, cat!"},
+  {"l":1,"q":"The ball is red. What colour is the ball?","a":"🔴 red","x":["🔵 blue","🟢 green"],"h":"Read the last word.","w":"The ball is red."},
+  {"l":1,"q":"The hen is in the box. Where is the hen?","e":"🐔","a":"in the box","x":["on the bed","in the sea"],"h":"Look for the word “in”.","w":"The hen is in the box."},
+  {"l":2,"q":"Amna has two cats and one fish. How many cats?","e":"🐱","a":"two","x":["one","three"],"h":"Read the word before “cats”.","w":"Amna has two cats."},
+  {"l":2,"q":"Dad is in the kitchen. He is cooking. What is Dad doing?","a":"🍳 cooking","x":["😴 sleeping","🏃 running"],"h":"He is …","w":"Dad is cooking in the kitchen."},
+  {"l":3,"q":"It is raining. Sara takes her umbrella. Why?","e":"☔","a":"Because it is raining","x":["Because it is hot","Because it is night"],"h":"Read the first sentence again.","w":"An umbrella keeps Sara dry in the rain."},
+  {"l":3,"q":"Tom is hungry. He eats a sandwich. Now he is full. How does Tom feel now?","e":"🥪","a":"full","x":["hungry","cold"],"h":"Look for the word “Now”.","w":"Now he is full."},
+  {"l":4,"q":"Mia shares her crayons with a new friend. Mia is …","e":"🖍️","a":"kind","x":["rude","lazy"],"h":"Sharing is a good thing to do.","w":"A person who shares is kind."}
+ ]},
+ {"id":"en.grammar","name":"Basic Grammar","icon":"🧩","bank":[
+  {"l":1,"q":"This is … apple.","e":"🍎","a":"an","x":["a","two"],"h":"“Apple” starts with a vowel: a, e, i, o, u.","w":"Use “an” before a vowel sound: an apple."},
+  {"l":1,"q":"This is … dog.","e":"🐶","a":"a","x":["an","two"],"h":"“Dog” starts with d.","w":"Use “a” before a consonant sound: a dog."},
+  {"l":2,"q":"One cat, two …","e":"🐱🐱","a":"cats","x":["cat","cates"],"h":"More than one. Add a letter.","w":"Add “s” for more than one: cats."},
+  {"l":2,"q":"I … a girl.","e":"👧","a":"am","x":["is","are"],"h":"I …","w":"We say “I am”."},
+  {"l":2,"q":"She … happy.","e":"😊","a":"is","x":["am","are"],"h":"She = one person.","w":"We say “she is”."},
+  {"l":3,"q":"They … my friends.","e":"👧👦","a":"are","x":["is","am"],"h":"They = more than one.","w":"We say “they are”."},
+  {"l":3,"q":"The cat is … the table.","v":{"t":"place","e":"🐱","on":"under"},"a":"under","x":["on","in"],"h":"Is the cat up or down?","w":"The cat is below the table. That is “under”."},
+  {"l":3,"q":"Look at the boy. … is running.","e":"🏃‍♂️","a":"He","x":["She","It"],"h":"A boy is …","w":"We use “he” for a boy."},
+  {"l":4,"kind":"arrange","mode":"sentence","lang":"en","q":"Make a sentence.","e":"🐦","tiles":["The","bird","can","fly."],"h":"Start with the capital letter.","w":"The + bird + can + fly."}
+ ]},
+ {"id":"en.daily","name":"Daily Conversation","icon":"💬","bank":[
+  {"l":1,"q":"It is morning. What do you say?","e":"🌅","a":"Good morning!","x":["Good night!","Goodbye!"],"h":"The sun is up.","w":"We say “Good morning” when the day starts."},
+  {"l":1,"q":"Your friend gives you a gift. What do you say?","e":"🎁","a":"Thank you!","x":["Sorry!","Good night!"],"h":"Be polite.","w":"Say “Thank you” when someone gives you something."},
+  {"l":1,"q":"You step on a friend's foot. What do you say?","e":"🦶","a":"I am sorry.","x":["Thank you.","Hello."],"h":"Your friend is hurt.","w":"Say “I am sorry” when you hurt someone."},
+  {"l":2,"q":"“How are you?”","a":"I am fine, thank you.","x":["I am seven years old.","My name is Amna."],"h":"They want to know how you feel.","w":"“How are you?” asks how you feel."},
+  {"l":2,"q":"“How old are you?”","a":"I am seven years old.","x":["I am fine.","I like cats."],"h":"Your answer needs a number.","w":"“How old” asks for your age."},
+  {"l":2,"q":"You want some water. What do you say?","e":"🥤","a":"May I have some water, please?","x":["Give me!","Go away."],"h":"Use the magic word.","w":"“May I” and “please” are polite words."},
+  {"l":3,"q":"“What is your favourite fruit?”","a":"I like mangoes.","x":["I like blue.","I go to school."],"h":"Your answer must be a fruit.","w":"A mango is a fruit."},
+  {"l":3,"q":"Someone says “Thank you”. You say …","a":"You are welcome.","x":["I am sorry.","Good morning."],"h":"It is a kind reply.","w":"“You are welcome” is the reply to “Thank you”."}
+ ]}
+],
+"activities":[
+ {"id":"en-puzzle-spell","topic":"en.spelling","game":"puzzle","title":"Spell the Word","gen":"spellEn"},
+ {"id":"en-puzzle-sent","topic":"en.grammar","game":"puzzle","title":"Build a Sentence","rounds":[
+  {"l":1,"kind":"arrange","mode":"sentence","q":"Make a sentence.","e":"🐱","tiles":["I","see","a","cat."],"h":"Start with “I”.","w":"I + see + a + cat."},
+  {"l":1,"kind":"arrange","mode":"sentence","q":"Make a sentence.","e":"🥛","tiles":["I","like","milk."],"h":"Start with “I”.","w":"I + like + milk."},
+  {"l":2,"kind":"arrange","mode":"sentence","q":"Make a sentence.","e":"🚌","tiles":["The","bus","is","big."],"h":"Start with the capital letter.","w":"The + bus + is + big."},
+  {"l":2,"kind":"arrange","mode":"sentence","q":"Make a sentence.","e":"🐟","tiles":["The","fish","can","swim."],"h":"Start with the capital letter.","w":"The + fish + can + swim."},
+  {"l":3,"kind":"arrange","mode":"sentence","q":"Make a sentence.","e":"👩","tiles":["My","mother","drinks","hot","tea."],"h":"Who drinks?","w":"My + mother + drinks + hot + tea."},
+  {"l":4,"kind":"arrange","mode":"sentence","q":"Make a sentence.","e":"🏫","tiles":["We","go","to","school","every","day."],"h":"“Every day” goes at the end.","w":"We + go + to + school + every + day."}]},
+ {"id":"en-voice-words","topic":"en.speaking","game":"voice","title":"What Is This?","gen":"voiceEn"},
+ {"id":"en-voice-animal","topic":"en.speaking","game":"voice","title":"What Animal Is This?","gen":"voiceAnimalEn"},
+ {"id":"en-drag-words","topic":"en.vocab","game":"drag","title":"Match Word and Picture","gen":"dragWordEn"},
+ {"id":"en-drag-groups","topic":"en.vocab","game":"drag","title":"Sort the Words","rounds":[
+  {"l":1,"kind":"sort","q":"Is it an animal or food?","bins":["🐾 Animal","🍽️ Food"],"items":[["🐱 cat",0],["🍞 bread",1],["🐄 cow",0],["🍌 banana",1]],"h":"Animals can move and breathe.","w":"Cat and cow are animals. Bread and banana are food."},
+  {"l":1,"kind":"sort","q":"Is it hot or cold?","bins":["🔥 Hot","❄️ Cold"],"items":[["☀️ sun",0],["🍦 ice cream",1],["🍲 soup",0],["🧊 ice",1]],"h":"Would it feel hot on your hand?","w":"The sun and soup are hot. Ice and ice cream are cold."},
+  {"l":2,"kind":"sort","q":"Is it big or small?","bins":["🏔️ Big","🔎 Small"],"items":[["🐘 elephant",0],["🐜 ant",1],["🚌 bus",0],["🐞 ladybird",1]],"h":"Can it fit in your hand?","w":"An elephant and a bus are big. An ant and a ladybird are small."},
+  {"l":3,"kind":"sort","q":"Where do we use it?","bins":["🏫 School","🛏️ Bedroom","🍳 Kitchen"],"items":[["📓 exercise book",0],["🛌 blanket",1],["🍳 pan",2],["📏 ruler",0],["🧸 teddy",1],["🥄 spoon",2]],"h":"Think of each room.","w":"Books are for school, a blanket is for bed, a pan is for cooking."}]},
+ {"id":"en-det-spell","topic":"en.spelling","game":"detective","title":"Spelling Detective","rounds":[
+  {"l":1,"kind":"words","q":"Find the wrong spelling.","e":"🐶","tokens":["The","dgo","is","big."],"wrong":1,"fix":"dog","h":"Look at the animal word.","w":"D-O-G, dog."},
+  {"l":1,"kind":"words","q":"Find the wrong spelling.","e":"🥛","tokens":["I","lik","milk."],"wrong":1,"fix":"like","h":"One word needs a silent e.","w":"L-I-K-E, like."},
+  {"l":2,"kind":"words","q":"Find the wrong word.","e":"🍎","tokens":["This","is","a","apple."],"wrong":2,"fix":"an","h":"“Apple” starts with a vowel.","w":"We say “an apple”."},
+  {"l":2,"kind":"words","q":"Find the wrong word.","e":"🐱🐱","tokens":["I","have","two","cat."],"wrong":3,"fix":"cats.","h":"Two means more than one.","w":"Two cats. Add s."},
+  {"l":3,"kind":"words","q":"Find the word that needs a capital letter.","e":"👧","tokens":["My","friend","is","amna."],"wrong":3,"fix":"Amna.","h":"Which word is a name?","w":"Names start with a capital letter."}]},
+ {"id":"en-story-teddy","topic":"en.reading","game":"story","title":"The Lost Teddy","rounds":[
+  {"l":1,"kind":"story","lang":"en","q":"The Lost Teddy","start":"a","nodes":{
+   "a":{"e":["🛝","🧸","👧"],"bg":"taman","t":"Amna sees a teddy at the park. Nobody is near it. What can Amna do?","c":[["Tell Mum","b"],["Take it home","c"],["Leave it in the rain","d"]]},
+   "b":{"e":["👩","👧","🧸"],"bg":"taman","t":"Mum says, “Good thinking! Let's find the owner.” How can they find the owner?","c":[["Ask the park guard","e"],["Make a sign","f"]]},
+   "c":{"e":["🏠","🧸","😟"],"bg":"rumah","t":"At home, Amna feels sad. Someone may be crying for this teddy.","c":[["Tell Mum the truth","b"]]},
+   "d":{"e":["🌧️","🧸","💧"],"bg":"hujan","t":"Drip, drop! The teddy gets wet. Amna runs back to help it.","c":[["Dry the teddy and tell Mum","b"]]},
+   "e":{"e":["💂","👦","🧸"],"bg":"taman","t":"The guard says, “A boy is looking for a teddy!” The boy is so happy.","c":[["Give him the teddy","g"]]},
+   "f":{"e":["📝","🧸","🌳"],"bg":"taman","t":"Amna draws a teddy on a sign. Soon, a boy runs to them.","c":[["Give him the teddy","g"]]},
+   "g":{"e":["👦","🧸","👧"],"bg":"taman","t":"“Thank you, Amna!” says the boy. “You are welcome!” says Amna. She is honest and kind.","end":"Honesty and kindness."}},
+   "ask":[
+    {"q":"What does Amna find?","a":"🧸 a teddy","x":["⚽ a ball","📖 a book"],"w":"Amna finds a teddy at the park."},
+    {"q":"How does the boy feel at the end?","a":"😊 happy","x":["😡 angry","😴 sleepy"],"w":"He has his teddy back, so he is happy."},
+    {"q":"What does Amna say to “Thank you”?","a":"You are welcome!","x":["Go away!","I am seven."],"w":"“You are welcome” is the reply to “Thank you”."}]}]},
+ {"id":"en-mem-bmen","topic":"en.vocab","game":"memory","title":"Memory: BM and English","gen":"memBmEn"},
+ {"id":"en-mem-pic","topic":"en.vocab","game":"memory","title":"Memory: Picture and Word","gen":"memPicEn"}
+]}

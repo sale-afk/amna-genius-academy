@@ -1,0 +1,132 @@
+{
+"id":"sn","no":4,"name":"Sains","nameEn":"Science","color":"#5fd6b4","icon":"sn",
+"topics":[
+ {"id":"sn.manusia","name":"Manusia dan Anggota Badan","icon":"🧒","bank":[
+  {"l":1,"q":"Kita guna apa untuk melihat?","a":"👁️ mata","x":["👂 telinga","👃 hidung"],"h":"Cuba pejam… apa yang jadi gelap?","w":"Mata ialah deria lihat."},
+  {"l":1,"q":"Kita guna apa untuk mendengar?","a":"👂 telinga","x":["👅 lidah","✋ tangan"],"h":"Ada dua, di kiri dan kanan kepala.","w":"Telinga ialah deria dengar."},
+  {"l":1,"q":"Kita guna apa untuk menghidu bau bunga?","e":"🌹","a":"👃 hidung","x":["👁️ mata","🦶 kaki"],"h":"Ada di tengah muka.","w":"Hidung ialah deria bau."},
+  {"l":2,"q":"Lidah membantu kita …","e":"👅","a":"merasa makanan","x":["mendengar lagu","melihat warna"],"h":"Gula manis. Limau masam.","w":"Lidah merasa manis, masam, masin dan pahit."},
+  {"l":2,"q":"Gula manis. Kita tahu dengan deria apa?","e":"🍬","a":"rasa","x":["lihat","dengar"],"h":"Guna lidah.","w":"Lidah ialah deria rasa."},
+  {"l":3,"q":"Anggota mana membantu kita berlari?","e":"🏃‍♀️","a":"🦵 kaki","x":["👂 telinga","👃 hidung"],"h":"Kita berdiri dengannya.","w":"Kaki membantu kita berdiri, berjalan dan berlari."},
+  {"l":4,"q":"Bahagian badan yang mengepam darah ialah …","e":"🩸","a":"🫀 jantung","x":["🧠 otak","🦷 gigi"],"h":"Letak tangan di dada. Dup dap!","w":"Jantung mengepam darah ke seluruh badan."}
+ ]},
+ {"id":"sn.haiwan","name":"Haiwan","icon":"🦁","bank":[
+  {"l":1,"q":"Haiwan mana boleh terbang?","a":"🐦 burung","x":["🐄 lembu","🐟 ikan"],"h":"Cari haiwan yang ada sayap.","w":"Burung ada sayap untuk terbang."},
+  {"l":1,"q":"Ikan tinggal di mana?","e":"🐟","a":"💧 dalam air","x":["🌳 atas pokok","🏜️ padang pasir"],"h":"Ikan berenang.","w":"Ikan hidup dan bernafas dalam air."},
+  {"l":2,"q":"Haiwan mana bertelur?","a":"🐔 ayam","x":["🐱 kucing","🐄 lembu"],"h":"Kita makan telurnya.","w":"Ayam bertelur. Kucing dan lembu melahirkan anak."},
+  {"l":2,"q":"Apa yang dimakan oleh arnab?","e":"🐰","a":"🥕 tumbuhan","x":["🥩 daging","🧱 batu"],"h":"Arnab suka lobak dan rumput.","w":"Arnab makan tumbuhan sahaja."},
+  {"l":3,"q":"Ulat bulu akan menjadi apa?","e":"🐛","a":"🦋 rama-rama","x":["🐝 lebah","🐜 semut"],"h":"Ia masuk dalam kepompong dahulu.","w":"Telur → ulat → kepompong → rama-rama."},
+  {"l":3,"q":"Badan ikan dilitupi oleh …","e":"🐠","a":"sisik","x":["bulu pelepah","rambut"],"h":"Ia licin dan berkilat.","w":"Sisik melindungi badan ikan."},
+  {"l":4,"q":"Haiwan mana makan tumbuhan dan haiwan lain?","a":"🐔 ayam","x":["🐄 lembu","🐅 harimau"],"h":"Ia makan padi dan juga cacing.","w":"Ayam makan biji dan cacing. Haiwan begini dipanggil omnivor."}
+ ]},
+ {"id":"sn.tumbuhan","name":"Tumbuhan","icon":"🌱","bank":[
+  {"l":1,"q":"Apa yang tumbuhan perlukan untuk hidup?","e":"🌱","a":"💧 air","x":["🍬 gula-gula","🧸 mainan"],"h":"Kita siram pokok dengan…","w":"Tumbuhan perlukan air, udara dan cahaya matahari."},
+  {"l":1,"q":"Bahagian mana ada di dalam tanah?","e":"🪴","a":"akar","x":["bunga","daun"],"h":"Kita tidak nampak bahagian ini.","w":"Akar di dalam tanah. Ia menyerap air."},
+  {"l":2,"q":"Apa warna kebanyakan daun?","e":"🍃","a":"🟢 hijau","x":["🔵 biru","🟣 ungu"],"h":"Tengok gambar.","w":"Kebanyakan daun berwarna hijau."},
+  {"l":2,"q":"Apa kerja akar?","a":"menyerap air","x":["membuat bunyi","menarik lebah"],"h":"Akar ada di dalam tanah yang lembap.","w":"Akar menyerap air dan memegang pokok supaya tidak tumbang."},
+  {"l":3,"q":"Daun membuat makanan dengan bantuan …","e":"🍃","a":"☀️ cahaya matahari","x":["🌙 cahaya bulan","🔦 lampu suluh"],"h":"Ia ada pada waktu siang.","w":"Daun guna cahaya matahari, air dan udara untuk membuat makanan."},
+  {"l":3,"q":"Biji benih yang disiram akan …","e":"🌰","a":"bercambah","x":["terbang","cair"],"h":"Keluar akar kecil dan pucuk.","w":"Biji benih bercambah menjadi anak pokok."},
+  {"l":4,"q":"Kenapa pokok di tempat gelap menjadi pucat dan lemah?","a":"Tidak cukup cahaya","x":["Terlalu banyak kawan","Terlalu banyak bunyi"],"h":"Apa yang tiada di tempat gelap?","w":"Tanpa cahaya, daun tidak dapat membuat makanan."}
+ ]},
+ {"id":"sn.hidup","name":"Benda Hidup dan Bukan Hidup","icon":"🪨","bank":[
+  {"l":1,"q":"Mana satu benda hidup?","a":"🐈 kucing","x":["🪑 kerusi","🪨 batu"],"h":"Yang mana boleh makan dan membesar?","w":"Kucing makan, bernafas dan membesar."},
+  {"l":1,"q":"Mana satu benda bukan hidup?","a":"🪨 batu","x":["🌳 pokok","🐟 ikan"],"h":"Yang mana tidak membesar?","w":"Batu tidak makan, tidak bernafas dan tidak membesar."},
+  {"l":2,"q":"Adakah pokok benda hidup?","e":"🌳","a":"Ya, ia membesar","x":["Tidak, ia tidak berjalan","Tidak, ia berwarna hijau"],"h":"Pokok kecil boleh jadi besar.","w":"Pokok membesar dan perlukan air. Jadi pokok ialah benda hidup."},
+  {"l":2,"q":"Semua benda hidup perlukan …","a":"air","x":["bateri","roda"],"h":"Kita minum setiap hari.","w":"Manusia, haiwan dan tumbuhan perlukan air."},
+  {"l":3,"q":"Robot boleh bergerak. Adakah ia benda hidup?","e":"🤖","a":"Tidak, ia tidak bernafas","x":["Ya, ia bergerak","Ya, ia ada mata"],"h":"Adakah robot makan dan membesar?","w":"Bergerak sahaja tidak cukup. Benda hidup bernafas, makan dan membesar."},
+  {"l":4,"q":"Mana satu ciri semua benda hidup?","a":"bernafas","x":["ada roda","boleh bercakap"],"h":"Kucing, pokok dan ikan semua buat begini.","w":"Semua benda hidup bernafas, termasuk tumbuhan."}
+ ]},
+ {"id":"sn.airudara","name":"Air dan Udara","icon":"💨","bank":[
+  {"l":1,"q":"Apa yang mengisi belon?","e":"🎈","a":"udara","x":["pasir","batu"],"h":"Kita tiup… fuuu!","w":"Kita tiup udara ke dalam belon."},
+  {"l":1,"q":"Ais ialah air yang …","e":"🧊","a":"beku","x":["panas","kering"],"h":"Ais sangat sejuk.","w":"Apabila air sangat sejuk, ia membeku menjadi ais."},
+  {"l":2,"q":"Angin ialah udara yang …","e":"🍃","a":"bergerak","x":["tidur","beku"],"h":"Angin buat daun bergoyang.","w":"Udara yang bergerak dipanggil angin."},
+  {"l":2,"q":"Apa jadi kepada ais di bawah matahari?","e":"🧊☀️","a":"cair","x":["membesar","jadi batu"],"h":"Matahari panas.","w":"Haba matahari mencairkan ais menjadi air."},
+  {"l":3,"q":"Baju basah dijemur menjadi kering. Air itu pergi ke mana?","e":"👕","a":"naik ke udara","x":["masuk dalam baju","hilang selamanya"],"h":"Air jadi wap yang kita tidak nampak.","w":"Air menjadi wap air dan naik ke udara. Ini dipanggil penyejatan."},
+  {"l":4,"q":"Air mendidih mengeluarkan …","e":"♨️","a":"wap air","x":["ais","pasir"],"h":"Kepulan putih yang panas. Jangan sentuh!","w":"Air yang sangat panas bertukar menjadi wap air."}
+ ]},
+ {"id":"sn.cahaya","name":"Cahaya dan Bayang-bayang","icon":"🔦","bank":[
+  {"l":1,"q":"Mana satu memberi cahaya?","a":"☀️ matahari","x":["🪨 batu","📖 buku"],"h":"Ia terang pada waktu siang.","w":"Matahari ialah sumber cahaya paling terang bagi kita."},
+  {"l":1,"q":"Bayang-bayang berwarna apa?","a":"gelap","x":["pelangi","putih terang"],"h":"Tengok lantai semasa berdiri di bawah matahari.","w":"Bayang-bayang ialah kawasan gelap yang tidak kena cahaya."},
+  {"l":2,"q":"Bila bayang-bayang terbentuk?","a":"cahaya dihalang benda","x":["benda itu basah","kita menyanyi"],"h":"Badan kita menghalang cahaya matahari.","w":"Apabila benda menghalang cahaya, bayang-bayang terbentuk di belakangnya."},
+  {"l":2,"q":"Benda mana membenarkan cahaya lalu?","a":"🪟 cermin tingkap","x":["🚪 pintu kayu","🧱 dinding"],"h":"Kita boleh nampak di sebaliknya.","w":"Kaca lutsinar membenarkan cahaya lalu."},
+  {"l":3,"q":"Lampu di kiri bola. Bayang-bayang ada di mana?","e":"🔦⚽","a":"di kanan","x":["di kiri","di dalam lampu"],"h":"Bayang-bayang berlawanan dengan lampu.","w":"Bayang-bayang selalu di sebelah bertentangan dengan cahaya."},
+  {"l":4,"q":"Bola didekatkan kepada lampu. Bayang-bayang menjadi …","a":"lebih besar","x":["lebih kecil","berwarna merah"],"h":"Cuba dengan tangan dan lampu suluh!","w":"Benda yang dekat dengan lampu menghalang lebih banyak cahaya, jadi bayang-bayang lebih besar."}
+ ]},
+ {"id":"sn.magnet","name":"Magnet","icon":"🧲","bank":[
+  {"l":1,"q":"Magnet menarik benda mana?","e":"🧲","a":"📎 klip besi","x":["🍃 daun","📄 kertas"],"h":"Cari benda daripada besi.","w":"Magnet menarik benda yang diperbuat daripada besi."},
+  {"l":1,"q":"Magnet tidak menarik …","e":"🧲","a":"✏️ pensel kayu","x":["🔩 skru besi","📌 paku besi"],"h":"Kayu bukan besi.","w":"Kayu tidak ditarik oleh magnet."},
+  {"l":2,"q":"Kutub yang sama pada dua magnet akan …","e":"🧲🧲","a":"menolak","x":["bercantum","menyanyi"],"h":"Utara dan Utara tidak mahu dekat.","w":"Kutub sama menolak. Kutub berlainan menarik."},
+  {"l":2,"q":"Di mana kita selalu guna magnet?","a":"pintu peti sejuk","x":["bantal","roti"],"h":"Pintu itu tertutup rapat sendiri.","w":"Pintu peti sejuk ada magnet supaya ia tertutup rapat."},
+  {"l":3,"q":"Paku jatuh dalam pasir. Cara paling mudah mencarinya?","e":"🏖️","a":"guna magnet","x":["guna tuala","guna payung"],"h":"Paku diperbuat daripada besi.","w":"Magnet menarik paku besi keluar dari pasir. Lebih selamat daripada guna tangan."},
+  {"l":4,"q":"Kutub Utara dan kutub Selatan magnet akan …","e":"🧲","a":"saling menarik","x":["saling menolak","tidak berbuat apa-apa"],"h":"Dua kutub ini berlainan.","w":"Kutub berlainan saling menarik."}
+ ]},
+ {"id":"sn.bahan","name":"Bahan dan Sifatnya","icon":"🧵","bank":[
+  {"l":1,"q":"Tingkap dibuat daripada …","e":"🪟","a":"kaca","x":["kain","kertas"],"h":"Kita boleh nampak luar.","w":"Kaca lutsinar, jadi cahaya boleh masuk."},
+  {"l":1,"q":"Baju dibuat daripada …","e":"👕","a":"kain","x":["batu","kayu"],"h":"Ia lembut.","w":"Kain lembut dan selesa dipakai."},
+  {"l":2,"q":"Bahan mana paling sesuai untuk baju hujan?","e":"🧥","a":"plastik","x":["kertas","kapas"],"h":"Air tidak boleh tembus.","w":"Plastik kalis air, jadi kita tidak basah."},
+  {"l":2,"q":"Span boleh menyerap …","e":"🧽","a":"air","x":["cahaya","bunyi"],"h":"Kita guna span untuk mencuci.","w":"Span ada banyak lubang kecil yang menyimpan air."},
+  {"l":3,"q":"Getah gelang boleh …","a":"diregang","x":["dimakan","dibaca"],"h":"Tarik… lepas… ia kembali!","w":"Getah bersifat kenyal. Ia boleh diregang dan kembali semula."},
+  {"l":4,"q":"Kenapa pemegang kuali dibuat daripada kayu atau plastik?","e":"🍳","a":"supaya tangan tidak panas","x":["supaya cantik sahaja","supaya lebih berat"],"h":"Besi cepat panas.","w":"Kayu dan plastik lambat mengalirkan haba."}
+ ]},
+ {"id":"sn.eksperimen","name":"Eksperimen Mudah","icon":"🧪","bank":[
+  {"l":1,"q":"Apa langkah pertama sebelum eksperimen?","e":"🧪","a":"membuat ramalan","x":["terus balik","membuang alat"],"h":"Kita teka dahulu apa akan berlaku.","w":"Ramal dahulu, kemudian uji."},
+  {"l":1,"q":"Siapa patut menemani kita semasa eksperimen di rumah?","a":"ibu atau ayah","x":["tiada sesiapa","anak kucing"],"h":"Orang dewasa jaga keselamatan kita.","w":"Eksperimen lebih selamat bersama orang dewasa."},
+  {"l":2,"q":"Ramalan kita salah. Apa patut kita buat?","a":"belajar sebabnya","x":["menangis","menipu keputusan"],"h":"Saintis selalu tersilap dan cuba lagi.","w":"Ramalan yang salah pun membantu kita belajar."},
+  {"l":2,"q":"Batu dimasukkan ke dalam air. Apa berlaku?","e":"🪨💧","a":"tenggelam","x":["terapung","terbang"],"h":"Batu padat dan berat.","w":"Batu lebih padat daripada air, jadi ia tenggelam."},
+  {"l":3,"q":"Untuk bandingkan dua pokok dengan adil, kita ubah …","e":"🪴🪴","a":"satu perkara sahaja","x":["semua perkara","nama pokok"],"h":"Contohnya: satu disiram, satu tidak.","w":"Jika satu perkara sahaja diubah, kita tahu apa sebabnya."},
+  {"l":4,"q":"Kenapa saintis mencatat pemerhatian?","e":"📝","a":"supaya tidak lupa","x":["supaya buku penuh","supaya cepat tidur"],"h":"Kita boleh baca semula nanti.","w":"Catatan membantu kita membandingkan keputusan."}
+ ]}
+],
+"activities":[
+ {"id":"sn-puzzle-kitar","topic":"sn.haiwan","game":"puzzle","title":"Susun Kitaran Hidup","rounds":[
+  {"l":1,"kind":"arrange","mode":"list","q":"Susun kitaran hidup ayam.","tiles":["🥚 telur","🐣 anak ayam","🐔 ayam"],"h":"Mula dengan telur.","w":"Telur menetas jadi anak ayam, kemudian membesar."},
+  {"l":1,"kind":"arrange","mode":"list","q":"Susun cara pokok membesar.","tiles":["🌰 biji benih","🌱 anak pokok","🌳 pokok besar"],"h":"Mula dengan benda paling kecil.","w":"Biji benih bercambah, jadi anak pokok, kemudian pokok besar."},
+  {"l":2,"kind":"arrange","mode":"list","q":"Susun kitaran hidup rama-rama.","tiles":["🥚 telur","🐛 ulat","🛌 kepompong","🦋 rama-rama"],"h":"Ulat tidur dahulu sebelum bersayap.","w":"Telur → ulat → kepompong → rama-rama."},
+  {"l":3,"kind":"arrange","mode":"list","q":"Susun langkah eksperimen.","tiles":["🤔 ramal","🧪 uji","👀 perhati","💡 faham sebab"],"h":"Kita teka dahulu.","w":"Ramal, uji, perhati, kemudian faham sebabnya."},
+  {"l":2,"kind":"arrange","mode":"word","q":"Susun huruf. Ia menarik besi.","e":"🧲","say":"magnet","tiles":["M","A","G","N","E","T"],"h":"Mula dengan M.","w":"M-A-G-N-E-T, magnet."}]},
+ {"id":"sn-voice-deria","topic":"sn.manusia","game":"voice","title":"Sebut Anggota Badan","rounds":[
+  {"l":1,"kind":"voice","q":"Apa nama anggota ini?","e":"👁️","a":"mata","x":["kaki","gigi"],"h":"Bermula dengan bunyi “ma”.","w":"Ini mata. Kita melihat dengan mata."},
+  {"l":1,"kind":"voice","q":"Apa nama anggota ini?","e":"👃","a":"hidung","x":["telinga","mulut"],"h":"Bermula dengan bunyi “hi”.","w":"Ini hidung. Kita menghidu dengan hidung."},
+  {"l":1,"kind":"voice","q":"Apa nama anggota ini?","e":"✋","a":"tangan","x":["kaki","mata"],"h":"Bermula dengan bunyi “ta”.","w":"Ini tangan. Kita memegang dengan tangan."},
+  {"l":2,"kind":"voice","q":"Apa nama anggota ini?","e":"👂","a":"telinga","x":["hidung","lidah"],"h":"Bermula dengan bunyi “te”.","w":"Ini telinga. Kita mendengar dengan telinga."},
+  {"l":2,"kind":"voice","q":"Kita merasa makanan dengan apa?","e":"🍦","a":"lidah","x":["kaki","mata"],"h":"Ada di dalam mulut.","w":"Lidah ialah deria rasa."}]},
+ {"id":"sn-drag-hidup","topic":"sn.hidup","game":"drag","title":"Hidup atau Bukan Hidup","rounds":[
+  {"l":1,"kind":"sort","q":"Benda hidup atau bukan hidup?","bins":["🌱 Hidup","🪨 Bukan hidup"],"items":[["🐈 kucing",0],["🪑 kerusi",1],["🌻 bunga",0],["🚗 kereta",1]],"h":"Adakah ia membesar?","w":"Kucing dan bunga membesar. Kerusi dan kereta tidak."},
+  {"l":1,"kind":"sort","q":"Terapung atau tenggelam?","bins":["🛟 Terapung","⚓ Tenggelam"],"items":[["🦆 itik getah",0],["🪨 batu",1],["🍃 daun",0],["🔑 kunci besi",1]],"h":"Benda ringan dan berongga selalu terapung.","w":"Batu dan kunci lebih padat daripada air."},
+  {"l":2,"kind":"sort","q":"Di mana haiwan ini tinggal?","bins":["🌊 Laut","🌳 Hutan","🏡 Ladang"],"items":[["🐙 sotong kurita",0],["🐒 monyet",1],["🐄 lembu",2],["🐬 lumba-lumba",0],["🐅 harimau",1],["🐐 kambing",2]],"h":"Fikir tempat mereka cari makanan.","w":"Setiap haiwan ada habitat yang sesuai dengannya."},
+  {"l":3,"kind":"sort","q":"Apa yang haiwan ini makan?","bins":["🌿 Tumbuhan","🥩 Daging"],"items":[["🐇 arnab",0],["🦁 singa",1],["🐄 lembu",0],["🐊 buaya",1],["🐘 gajah",0],["🦅 helang",1]],"h":"Tengok gigi dan cara mereka memburu.","w":"Arnab, lembu, gajah makan tumbuhan. Singa, buaya, helang makan daging."}]},
+ {"id":"sn-det-ganjil","topic":"sn.bahan","game":"detective","title":"Objek yang Tidak Sesuai","rounds":[
+  {"l":1,"q":"Mana yang tidak sama kumpulan?","a":"🪑","x":["🐶","🐱","🐰"],"h":"Tiga ialah haiwan.","w":"Kerusi bukan haiwan.","ask":{"q":"Kenapa 🪑 tidak sesuai?","a":"Ia benda bukan hidup","x":["Ia berwarna coklat","Ia besar"],"w":"Kerusi tidak bernafas dan tidak membesar."}},
+  {"l":1,"q":"Mana yang tidak sama kumpulan?","a":"🐟","x":["🐦","🦅","🦆"],"h":"Tiga ada sayap.","w":"Ikan tiada sayap.","ask":{"q":"Kenapa 🐟 tidak sesuai?","a":"Ia tiada sayap","x":["Ia suka makan","Ia kecil"],"w":"Burung, helang dan itik ialah burung yang bersayap."}},
+  {"l":2,"q":"Mana yang tidak sama kumpulan?","a":"🍃","x":["🔩","📎","🔧"],"h":"Uji dengan magnet!","w":"Daun bukan besi.","ask":{"q":"Kenapa 🍃 tidak sesuai?","a":"Magnet tidak menariknya","x":["Ia cantik","Ia lama"],"w":"Skru, klip dan sepana dibuat daripada besi."}},
+  {"l":3,"kind":"clue","q":"Siapa haiwan misteri?","clues":["Saya ada empat kaki.","Saya makan rumput.","Saya ada belalai yang panjang."],"a":"🐘 gajah","x":["🐄 lembu","🦁 singa","🐒 monyet"],"h":"Siapa ada belalai?","w":"Hanya gajah ada belalai."},
+  {"l":3,"kind":"clue","q":"Benda misteri apa ini?","clues":["Saya sejuk.","Saya keras macam batu.","Saya cair di bawah matahari."],"a":"🧊 ais","x":["🪨 batu","🍬 gula-gula","🔑 kunci"],"h":"Ia dibuat daripada air.","w":"Ais ialah air beku. Haba mencairkannya."}]},
+ {"id":"sn-build-jambatan","topic":"sn.bahan","game":"build","title":"Jambatan Arnab","rounds":[
+  {"l":1,"kind":"build","sim":"bridge","q":"Arnab mahu menyeberang sungai. Bina jambatan!","gap":4,"load":["🐇","arnab",2],"pillars":1,"h":"Kertas cepat bengkok. Cuba bahan lebih kuat atau tambah tiang.","w":"Bahan kuat dan tiang sokongan membantu jambatan menahan berat."},
+  {"l":2,"kind":"build","sim":"bridge","q":"Lembu pula mahu menyeberang. Lembu lebih berat!","gap":5,"load":["🐄","lembu",5],"pillars":2,"h":"Letak tiang di tengah supaya jarak tanpa sokongan jadi pendek.","w":"Jarak tanpa tiang yang pendek menjadikan jambatan lebih kuat."},
+  {"l":3,"kind":"build","sim":"bridge","q":"Gajah mahu menyeberang sungai yang lebar!","gap":6,"load":["🐘","gajah",9],"pillars":2,"h":"Guna bahan paling kuat dan jarakkan tiang sama rata.","w":"Tiang yang sama jarak membahagikan berat dengan baik."}]},
+ {"id":"sn-story-pokok","topic":"sn.tumbuhan","game":"story","title":"Rahsia Pokok Layu","rounds":[
+  {"l":1,"kind":"story","q":"Rahsia Pokok Layu","start":"a","nodes":{
+   "a":{"e":["🥀","👧","🪟"],"bg":"rumah","t":"Pokok bunga Amna layu. Daunnya kuning. Apa Amna patut buat dahulu?","c":[["Perhatikan tanah dan tempatnya","b"],["Buang pokok itu","c"],["Cat daun jadi hijau","d"]]},
+   "b":{"e":["🔎","🪴","👧"],"bg":"rumah","t":"Tanah sangat kering. Pokok itu juga jauh dari tingkap. Apa idea Amna?","c":[["Siram dan letak dekat cahaya","e"],["Siram dengan air sabun","f"]]},
+   "c":{"e":["🗑️","🥀","🤔"],"bg":"rumah","t":"Tunggu! Ada satu pucuk hijau kecil. Pokok ini masih hidup.","c":[["Ambil semula dan perhatikan","b"]]},
+   "d":{"e":["🎨","🥀","😕"],"bg":"rumah","t":"Cat menutup daun. Daun tidak dapat cahaya. Pokok makin lemah. Amna lap daun itu perlahan-lahan.","c":[["Cari punca sebenar","b"]]},
+   "e":{"e":["☀️","🪴","💧"],"bg":"taman","t":"Hari 1… Hari 3… Hari 7… Daun hijau baharu tumbuh!","c":[["Catat dalam buku saintis","g"]]},
+   "f":{"e":["🧼","🪴","🚫"],"bg":"rumah","t":"Ibu kata sabun boleh merosakkan akar. Pokok perlukan air bersih.","c":[["Guna air bersih dan cahaya","e"]]},
+   "g":{"e":["📓","🌸","👧"],"bg":"taman","t":"Amna lukis pokoknya setiap hari. Kini ia berbunga. Amna sudah berfikir macam saintis!","end":"Sabar, perhati dan cari sebab."}},
+   "ask":[
+    {"q":"Kenapa pokok itu layu?","a":"Kurang air dan cahaya","x":["Terlalu gembira","Terlalu banyak kawan"],"w":"Tanah kering dan pokok jauh dari cahaya."},
+    {"q":"Apa yang Amna buat dahulu sebelum bertindak?","a":"Memerhati","x":["Menangis","Tidur"],"w":"Saintis memerhati dahulu untuk mencari punca."}]}]},
+ {"id":"sn-exp-apung","topic":"sn.eksperimen","game":"experiment","title":"Terapung atau Tenggelam","rounds":[
+  {"l":1,"kind":"experiment","app":"tank","q":"Terapung atau tenggelam?","intro":"Kita masukkan setiap benda ke dalam air.","outcomes":[["float","🛟 Terapung"],["sink","⚓ Tenggelam"]],"items":[["🍎","epal","float"],["🪨","batu","sink"],["🪵","kayu","float"],["🔑","kunci besi","sink"]],"ask":{"q":"Kenapa batu tenggelam?","a":"Batu lebih padat daripada air","x":["Batu tidak suka air","Batu berwarna kelabu"],"w":"Benda yang lebih padat daripada air akan tenggelam."}}]},
+ {"id":"sn-exp-magnet","topic":"sn.magnet","game":"experiment","title":"Makmal Magnet","rounds":[
+  {"l":1,"kind":"experiment","app":"magnet","q":"Adakah magnet menariknya?","intro":"Kita dekatkan magnet kepada setiap benda.","outcomes":[["pull","🧲 Ditarik"],["no","✋ Tidak ditarik"]],"items":[["📎","klip besi","pull"],["🍃","daun","no"],["🔩","skru besi","pull"],["🧸","patung kain","no"]],"ask":{"q":"Benda apa yang ditarik oleh magnet?","a":"Benda daripada besi","x":["Benda yang cantik","Benda yang lembut"],"w":"Magnet menarik besi. Kain dan daun tidak ditarik."}}]},
+ {"id":"sn-exp-bayang","topic":"sn.cahaya","game":"experiment","title":"Makmal Bayang-bayang","rounds":[
+  {"l":1,"kind":"experiment","app":"shadow","q":"Bayang-bayang jadi besar atau kecil?","intro":"Kita gerakkan arnab mainan di hadapan lampu suluh.","outcomes":[["big","🔍 Besar"],["small","🤏 Kecil"]],"items":[["🐇","arnab dekat dengan lampu","big"],["🐇","arnab jauh dari lampu","small"]],"ask":{"q":"Kenapa bayang-bayang terbentuk?","a":"Arnab menghalang cahaya","x":["Arnab berwarna putih","Dinding itu basah"],"w":"Cahaya tidak dapat menembusi arnab, jadi kawasan di belakangnya gelap."}}]},
+ {"id":"sn-exp-ais","topic":"sn.airudara","game":"experiment","title":"Ais Mencair","rounds":[
+  {"l":1,"kind":"experiment","app":"ice","q":"Apa jadi kepada ais selepas 30 minit?","intro":"Kita letak ais di tiga tempat berbeza.","outcomes":[["melt","💧 Cair"],["frozen","🧊 Kekal beku"]],"items":[["☀️","bawah matahari","melt"],["❄️","dalam peti beku","frozen"],["🏠","atas meja","melt"]],"ask":{"q":"Kenapa ais di bawah matahari cair?","a":"Ada haba","x":["Ada bunyi","Ada angin laut"],"w":"Haba menukar ais menjadi air."}}]},
+ {"id":"sn-exp-pokok","topic":"sn.tumbuhan","game":"experiment","title":"Pertumbuhan Pokok","rounds":[
+  {"l":1,"kind":"experiment","app":"plant","q":"Pokok ini subur atau layu selepas 7 hari?","intro":"Tiga pokok yang sama. Setiap satu dijaga dengan cara berbeza.","outcomes":[["grow","🌻 Subur"],["wilt","🥀 Layu"]],"items":[["💧☀️","ada air dan cahaya","grow"],["☀️","ada cahaya, tiada air","wilt"],["💧🌑","ada air, tiada cahaya","wilt"]],"ask":{"q":"Apa yang pokok perlukan untuk subur?","a":"Air dan cahaya","x":["Air sahaja","Gelap sahaja"],"w":"Pokok perlukan air dan cahaya. Kurang satu, ia menjadi lemah."}}]},
+ {"id":"sn-mem-anak","topic":"sn.haiwan","game":"memory","title":"Haiwan dan Anaknya","rounds":[
+  {"l":1,"kind":"memory","q":"Padankan haiwan dengan anaknya.","pairs":[["🐔 ayam","🐣 anak ayam"],["🦋 rama-rama","🐛 ulat"],["🐸 katak","💧 berudu"],["🐦 burung","🪺 anak burung"],["🐱 kucing","🐈 anak kucing"],["🐶 anjing","🐕 anak anjing"],["🐄 lembu","🐮 anak lembu"],["🐑 biri-biri","🐏 anak biri-biri"]],"w":"Setiap haiwan membesar daripada anak kepada dewasa."}]}
+]}

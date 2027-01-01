@@ -1,0 +1,116 @@
+{
+"id":"kh","no":8,"name":"Kemahiran Hidup","nameEn":"Life Skills","color":"#f7c948","icon":"kh",
+"topics":[
+ {"id":"kh.pakaian","name":"Mengurus Pakaian","icon":"👚","bank":[
+  {"l":1,"q":"Baju kotor diletakkan di mana?","e":"👕","a":"🧺 bakul baju","x":["🛏️ bawah katil","🍽️ atas meja"],"h":"Ibu ambil dari situ untuk dibasuh.","w":"Bakul memudahkan baju dikumpul dan dibasuh."},
+  {"l":1,"q":"Baju dipakai di bahagian mana?","e":"👕","a":"badan","x":["kaki","kepala sahaja"],"h":"Masukkan tangan ke lengan baju.","w":"Baju menutup badan."},
+  {"l":2,"q":"Selepas baju kering di ampaian, kita …","e":"👚","a":"lipat dan simpan","x":["campak ke lantai","basahkan semula"],"h":"Supaya tidak berkedut.","w":"Lipat dan simpan dalam almari."},
+  {"l":2,"q":"Hari sukan. Baju mana sesuai?","e":"🏃‍♀️","a":"baju sukan","x":["baju tidur","baju hujan"],"h":"Mudah bergerak dan serap peluh.","w":"Pilih pakaian mengikut aktiviti."},
+  {"l":3,"q":"Kenapa baju putih dan berwarna diasingkan semasa membasuh?","e":"🧺","a":"supaya warna tidak luntur ke baju putih","x":["supaya mesin berehat","supaya baju wangi"],"h":"Baju merah boleh mewarnakan air.","w":"Warna boleh luntur dan mengotorkan baju putih."}
+ ]},
+ {"id":"kh.bilik","name":"Mengemas Bilik","icon":"🛏️","bank":[
+  {"l":1,"q":"Selepas bangun tidur, kita kemas …","e":"🛏️","a":"katil","x":["bumbung","kereta"],"h":"Tempat kita tidur.","w":"Kemas katil supaya bilik nampak kemas."},
+  {"l":1,"q":"Selepas bermain, mainan disimpan di …","e":"🧸","a":"kotak mainan","x":["tangga","bilik air"],"h":"Supaya tiada orang tersandung.","w":"Mainan di tangga boleh membuat orang jatuh."},
+  {"l":2,"q":"Buku patut disusun di …","e":"📚","a":"rak buku","x":["peti sejuk","sinki"],"h":"Mudah dicari.","w":"Rak menjaga buku supaya tidak rosak."},
+  {"l":3,"q":"Bilik sangat bersepah. Cara terbaik untuk mula?","e":"🧹","a":"kemas satu bahagian dahulu","x":["tutup pintu","tunggu esok lusa"],"h":"Sedikit demi sedikit.","w":"Kerja besar jadi mudah apabila dibahagi kecil-kecil."}
+ ]},
+ {"id":"kh.beg","name":"Menyusun Barang Sekolah","icon":"🎒","bank":[
+  {"l":1,"q":"Apa yang perlu dibawa ke sekolah?","e":"🎒","a":"📓 buku","x":["📺 televisyen","🛏️ katil"],"h":"Untuk belajar.","w":"Buku dan alat tulis diperlukan di sekolah."},
+  {"l":1,"q":"Pensel disimpan di dalam …","e":"✏️","a":"kotak pensel","x":["botol air","kasut"],"h":"Supaya tidak hilang.","w":"Kotak pensel menjaga alat tulis."},
+  {"l":2,"q":"Bila masa terbaik menyusun beg sekolah?","e":"🎒","a":"malam sebelumnya","x":["semasa bas sampai","selepas sekolah habis"],"h":"Supaya pagi tidak tergesa-gesa.","w":"Siapkan beg awal dan ikut jadual waktu."},
+  {"l":3,"q":"Buku berat dan roti. Mana diletak di bawah dalam beg?","e":"🎒🍞","a":"buku berat","x":["roti","sama sahaja"],"h":"Kalau roti di bawah, apa jadi?","w":"Benda berat di bawah supaya roti tidak penyek."}
+ ]},
+ {"id":"kh.masa","name":"Mengurus Masa","icon":"⏰","bank":[
+  {"l":1,"q":"Kita makan sarapan pada waktu …","e":"🌅","a":"pagi","x":["tengah malam","petang"],"h":"Sebelum ke sekolah.","w":"Sarapan dimakan pada waktu pagi."},
+  {"l":1,"q":"Apa membantu kita bangun awal?","a":"⏰ jam loceng","x":["🧸 patung","🍭 lolipop"],"h":"Kring! Kring!","w":"Jam loceng mengingatkan kita masa bangun."},
+  {"l":2,"q":"Ada kerja rumah dan mahu bermain. Mana dahulu?","e":"📚⚽","a":"kerja rumah","x":["main sampai malam","tidak buat kedua-duanya"],"h":"Siapkan yang penting dahulu.","w":"Selepas kerja siap, bermain jadi lebih seronok."},
+  {"l":3,"q":"Sekolah bermula 7:30. Perjalanan 15 minit. Patut keluar rumah sebelum …","e":"🚌","a":"7:15","x":["7:45","8:00"],"h":"Tolak 15 minit daripada 7:30.","w":"7:30 tolak 15 minit ialah 7:15."}
+ ]},
+ {"id":"kh.beli","name":"Membeli Barang","icon":"🛒","bank":[
+  {"l":1,"q":"Di mana kita bayar barang?","e":"🏪","a":"kaunter","x":["tandas","tempat letak kereta"],"h":"Ada juruwang di situ.","w":"Juruwang di kaunter menerima bayaran."},
+  {"l":1,"q":"Ramai orang di kaunter. Kita patut …","e":"🧍🧍🧍","a":"beratur","x":["memotong barisan","menolak orang"],"h":"Tunggu giliran.","w":"Beratur itu adil dan sopan."},
+  {"l":2,"q":"Sebelum ke kedai, kita buat …","e":"📝","a":"senarai barang","x":["lukisan dinding","kek"],"h":"Supaya tidak lupa.","w":"Senarai membantu kita beli yang perlu sahaja."},
+  {"l":2,"q":"Roti RM3. Amna ada RM5. Cukup atau tidak?","e":"🍞","a":"cukup","x":["tidak cukup","tidak tahu"],"h":"5 lebih besar daripada 3?","w":"RM5 lebih daripada RM3. Bakinya RM2."},
+  {"l":3,"q":"Sebelum beli susu, kita semak …","e":"🥛","a":"tarikh luput","x":["warna kedai","nama juruwang"],"h":"Susu lama boleh rosak.","w":"Tarikh luput memberitahu bila makanan tidak lagi selamat."}
+ ]},
+ {"id":"kh.wang","name":"Mengurus Wang Saku","icon":"💰","bank":[
+  {"l":1,"q":"Wang yang belum diguna patut …","e":"🐷","a":"disimpan dalam tabung","x":["dibuang","dikoyak"],"h":"Kring… masuk tabung!","w":"Menabung membantu kita membeli sesuatu nanti."},
+  {"l":1,"q":"Mana satu keperluan?","a":"🍚 makanan","x":["🎮 permainan video","🎈 belon"],"h":"Kita tidak boleh hidup tanpanya.","w":"Keperluan ialah benda yang kita mesti ada."},
+  {"l":2,"q":"Mana satu kehendak, bukan keperluan?","a":"🧸 mainan baharu","x":["💧 air","🏠 rumah"],"h":"Kita masih boleh hidup tanpanya.","w":"Kehendak ialah benda yang kita suka tetapi tidak mesti ada."},
+  {"l":2,"q":"Amna simpan RM1 setiap hari. Selepas 5 hari ada …","e":"🐷","a":"RM5","x":["RM1","RM10"],"h":"1+1+1+1+1","w":"RM1 × 5 hari = RM5."},
+  {"l":3,"q":"Wang saku RM4. Makan RM2, simpan RM1. Baki berapa?","e":"💵","a":"RM1","x":["RM3","RM4"],"h":"4 tolak 2 tolak 1.","w":"4 − 2 − 1 = 1."}
+ ]},
+ {"id":"kh.bantu","name":"Membantu Ibu Bapa","icon":"🤝","bank":[
+  {"l":1,"q":"Cara membantu di meja makan?","e":"🍽️","a":"menyusun sudu","x":["membaling pinggan","bersembunyi"],"h":"Kerja yang ringan dan selamat.","w":"Menyusun sudu ialah bantuan yang sesuai untuk umur kita."},
+  {"l":1,"q":"Ibu sedang penat. Kita boleh …","e":"👩","a":"menolong mengemas","x":["menjerit","menyepahkan rumah"],"h":"Buat ibu senyum.","w":"Menolong tanpa disuruh ialah tanda sayang."},
+  {"l":2,"q":"Kerja mana selamat untuk umur 7 tahun?","a":"🧸 mengemas mainan","x":["🔪 memotong daging seorang diri","🔥 menggoreng ikan"],"h":"Jauhi api dan pisau.","w":"Kerja dengan api dan pisau perlu orang dewasa."},
+  {"l":3,"q":"Adik menangis, ibu sedang solat. Apa boleh Amna buat?","e":"👶","a":"menemani adik dengan tenang","x":["menarik ibu","membiarkan adik di tangga"],"h":"Ibu akan selesai sebentar lagi.","w":"Temani adik di tempat selamat sehingga ibu selesai."}
+ ]},
+ {"id":"kh.rumah","name":"Keselamatan di Rumah","icon":"🏠","bank":[
+  {"l":1,"q":"Siapa boleh guna dapur gas?","e":"🔥","a":"orang dewasa","x":["bayi","Amna seorang diri"],"h":"Api panas dan bahaya.","w":"Kanak-kanak perlu orang dewasa semasa di dapur."},
+  {"l":1,"q":"Lantai basah. Kita patut …","e":"💦","a":"berjalan perlahan","x":["berlari","melompat"],"h":"Licin!","w":"Lantai basah licin dan boleh membuat kita jatuh."},
+  {"l":2,"q":"Jumpa ubat di atas meja. Apa patut dibuat?","e":"💊","a":"jangan sentuh, beritahu ibu","x":["makan macam gula-gula","beri kepada adik"],"h":"Ubat bukan gula-gula.","w":"Ubat hanya diberi oleh orang dewasa."},
+  {"l":2,"q":"Tangan basah. Bolehkah sentuh suis?","e":"🔌","a":"Tidak boleh","x":["Boleh","Boleh jika cepat"],"h":"Air dan elektrik berbahaya.","w":"Air mengalirkan elektrik. Keringkan tangan dahulu."},
+  {"l":3,"q":"Ternampak asap dan api di rumah. Apa dahulu?","e":"🔥","a":"keluar rumah dan minta bantuan","x":["sembunyi bawah katil","ambil mainan"],"h":"Badan kita lebih penting daripada barang.","w":"Keluar segera, beritahu orang dewasa dan hubungi 999."},
+  {"l":3,"q":"Seorang diri di rumah sekejap. Orang tidak dikenali ketuk pintu.","e":"🚪","a":"jangan buka, hubungi ibu ayah","x":["buka pintu","ajak masuk"],"h":"Kita tidak kenal dia.","w":"Jangan buka pintu kepada orang tidak dikenali."}
+ ]},
+ {"id":"kh.keputusan","name":"Membuat Keputusan","icon":"🤔","bank":[
+  {"l":1,"q":"Hujan di luar. Apa keputusan yang baik?","e":"🌧️","a":"bawa payung","x":["pakai cermin mata hitam","tidak pakai kasut"],"h":"Supaya tidak basah.","w":"Kita memilih berdasarkan keadaan."},
+  {"l":2,"q":"Terjumpa dompet di sekolah. Apa keputusan jujur?","e":"👛","a":"beri kepada cikgu","x":["simpan sendiri","belanja semua"],"h":"Dompet itu milik orang lain.","w":"Cikgu boleh mencari pemiliknya."},
+  {"l":2,"q":"Sebelum membuat keputusan, kita patut …","a":"fikir akibatnya","x":["tutup mata","ikut kawan sahaja"],"h":"“Kalau saya buat ini, apa jadi?”","w":"Berhenti, fikir, pilih."},
+  {"l":3,"q":"Kawan ajak buat perkara yang salah. Amna patut …","e":"🙅‍♀️","a":"kata “tak nak” dengan sopan","x":["ikut juga","buat senyap-senyap"],"h":"Berani buat yang betul.","w":"Kawan yang baik tidak memaksa kita membuat salah."},
+  {"l":4,"q":"Satu kek, tiga orang mahu. Apa cara adil?","e":"🍰","a":"potong tiga sama besar","x":["siapa kuat dia dapat","sorok kek"],"h":"Semua dapat sama.","w":"Membahagi sama rata itu adil."}
+ ]}
+],
+"activities":[
+ {"id":"kh-puzzle-rutin","topic":"kh.masa","game":"puzzle","title":"Susun Rutin Harian","rounds":[
+  {"l":1,"kind":"arrange","mode":"list","q":"Susun rutin pagi.","tiles":["⏰ bangun","🪥 gosok gigi","🍳 sarapan","🏫 ke sekolah"],"h":"Bangun dahulu!","w":"Bangun, gosok gigi, sarapan, ke sekolah."},
+  {"l":1,"kind":"arrange","mode":"list","q":"Susun cara memakai kasut.","tiles":["🧦 pakai stoking","👟 pakai kasut","🎀 ikat tali"],"h":"Stoking di dalam kasut.","w":"Stoking, kasut, kemudian ikat tali."},
+  {"l":2,"kind":"arrange","mode":"list","q":"Susun cara membeli barang.","tiles":["📝 buat senarai","🛒 pilih barang","💵 bayar","🧾 ambil baki dan resit"],"h":"Rancang dahulu.","w":"Senarai, pilih, bayar, ambil baki."},
+  {"l":2,"kind":"arrange","mode":"list","q":"Susun cara menjaga baju.","tiles":["🧺 basuh","☀️ jemur","👚 lipat","🚪 simpan dalam almari"],"h":"Baju kotor perlu dibasuh.","w":"Basuh, jemur, lipat, simpan."}]},
+ {"id":"kh-voice-sopan","topic":"kh.bantu","game":"voice","title":"Cakap dengan Sopan","rounds":[
+  {"l":1,"kind":"voice","q":"Nenek beri hadiah. Apa Amna kata?","e":"🎁","a":"terima kasih","x":["tak nak","cepatlah"],"h":"Terima …","w":"Terima kasih ialah kata berterima kasih."},
+  {"l":1,"kind":"voice","q":"Amna terlanggar kawan. Apa Amna kata?","e":"🤕","a":"maaf","x":["hore","pergi"],"alt":["minta maaf","maafkan saya","saya minta maaf"],"h":"Bermula dengan bunyi “ma”.","w":"Maaf menunjukkan kita bertanggungjawab."},
+  {"l":1,"kind":"voice","q":"Jumpa kawan waktu pagi. Apa Amna kata?","e":"🌅","a":"selamat pagi","x":["selamat malam","selamat tinggal"],"h":"Selamat …","w":"Selamat pagi!"},
+  {"l":2,"kind":"voice","q":"Nombor telefon kecemasan? Sebut satu-satu.","e":"🚑","a":"sembilan sembilan sembilan","x":["satu dua tiga","lima lima lima"],"alt":["999","9 9 9"],"h":"Nombor selepas lapan, tiga kali.","w":"999. Guna hanya untuk kecemasan."}]},
+ {"id":"kh-drag-beg","topic":"kh.beg","game":"drag","title":"Isi Beg Sekolah","rounds":[
+  {"l":1,"kind":"sort","q":"Masukkan barang sekolah ke dalam beg.","bins":["🎒 Beg sekolah","🏠 Tinggal di rumah"],"items":[["📓 buku",0],["🧸 patung",1],["✏️ pensel",0],["📺 televisyen",1],["🍱 bekal",0]],"h":"Apa diperlukan untuk belajar dan makan?","w":"Buku, pensel dan bekal dibawa ke sekolah."},
+  {"l":2,"kind":"sort","q":"Simpan barang di tempatnya.","bins":["👚 Almari","📚 Rak buku","🧸 Kotak mainan"],"items":[["👗 gaun",0],["📖 buku cerita",1],["🚗 kereta mainan",2],["👖 seluar",0],["📘 kamus",1],["🪀 yoyo",2]],"h":"Pakaian di almari.","w":"Setiap barang ada tempatnya."},
+  {"l":2,"kind":"sort","q":"Keperluan atau kehendak?","bins":["❗ Keperluan","💭 Kehendak"],"items":[["💧 air",0],["🎮 permainan video",1],["🍚 makanan",0],["🍭 lolipop",1],["👕 pakaian",0],["🎡 taman tema",1]],"h":"Mana yang kita mesti ada?","w":"Keperluan didahulukan sebelum kehendak."}]},
+ {"id":"kh-det-bahaya","topic":"kh.rumah","game":"detective","title":"Cari Bahaya di Rumah","rounds":[
+  {"l":1,"kind":"spot","q":"Cari 4 bahaya di dapur.","bg":"dapur","scene":[["🔥",24,44,12,"api tidak dijaga"],["🔪",46,56,11,"pisau tajam"],["🍎",62,54,9],["💦",70,86,13,"lantai basah"],["🔌",88,34,10,"soket elektrik"],["🪴",10,24,12],["🥛",36,56,9]],"h":"Apa yang panas, tajam, licin atau ada elektrik?","w":"Api, pisau, lantai basah dan soket boleh mencederakan.","ask":{"q":"Apa patut Amna buat jika nampak bahaya?","a":"Jauhi dan beritahu orang dewasa","x":["Sentuh untuk pastikan","Biarkan sahaja"],"w":"Jauhkan diri dahulu, kemudian beritahu orang dewasa."}},
+  {"l":2,"kind":"spot","q":"Cari 3 bahaya di bilik.","bg":"bilik","scene":[["💊",22,54,10,"ubat"],["🛏️",52,60,22],["✂️",76,78,11,"gunting terbuka"],["🧸",36,82,11],["🕯️",84,40,11,"lilin menyala"],["🖼️",50,18,13]],"h":"Satu boleh ditelan, satu tajam, satu panas.","w":"Ubat, gunting dan lilin mesti disimpan dengan selamat.","ask":{"q":"Kenapa lilin dekat langsir bahaya?","a":"Boleh menyebabkan kebakaran","x":["Langsir jadi wangi","Bilik jadi sejuk"],"w":"Api boleh merebak pada kain dengan cepat."}},
+  {"l":3,"kind":"clue","q":"Siapa makan kuih Amna?","clues":["Ada serbuk di lantai dapur.","Ada kesan kaki yang kecil.","Ada bunyi “meow” di bawah meja."],"a":"🐱 kucing","x":["👴 datuk","🐘 gajah","👮 polis"],"h":"Siapa berbunyi “meow”?","w":"Kaki kecil dan bunyi meow. Kucing yang makan!"}]},
+ {"id":"kh-build-rak","topic":"kh.bilik","game":"build","title":"Bina Rak Buku","rounds":[
+  {"l":1,"kind":"build","sim":"bridge","q":"Bina papan rak untuk menampung buku.","gap":4,"load":["📚","timbunan buku",4],"pillars":1,"scene":"shelf","h":"Papan kayu dengan sokongan di tengah lebih kuat.","w":"Rak yang panjang perlukan sokongan di tengah."}]},
+ {"id":"kh-build-kereta","topic":"kh.keputusan","game":"build","title":"Bina Kereta Selamat","rounds":[
+  {"l":1,"kind":"build","sim":"assemble","shape":"car","q":"Bina kereta yang selamat untuk membawa keluarga.","slots":[{"name":"Roda","options":[["⚫","bulat getah",{"gerak":3}],["🟥","segi empat",{"gerak":0}]]},{"name":"Badan","options":[["🔩","besi",{"kuat":3}],["📄","kertas",{"kuat":0}],["🪵","kayu",{"kuat":1}]]},{"name":"Keselamatan","options":[["🎗️","tali pinggang keledar",{"selamat":3}],["🎈","belon",{"selamat":0}]]}],"need":{"gerak":2,"kuat":2,"selamat":2},"msgs":{"gerak":"Kereta tidak bergerak! Roda perlu bulat.","kuat":"Badan kereta kemik! Perlu bahan lebih kuat.","selamat":"Penumpang tidak selamat! Perlu tali pinggang keledar."},"test":"🛣️","h":"Apa bentuk yang boleh berpusing?","w":"Roda bulat, badan kuat dan tali pinggang keledar menjadikan kereta selamat."}]},
+ {"id":"kh-story-duit","topic":"kh.keputusan","game":"story","title":"Duit Terjumpa","rounds":[
+  {"l":1,"kind":"story","q":"Duit Terjumpa","start":"a","nodes":{
+   "a":{"e":["🏫","💵","👧"],"bg":"kelas","t":"Amna terjumpa RM10 di kantin. Tiada sesiapa di situ. Apa Amna buat?","c":[["Serahkan kepada cikgu","b"],["Beli banyak aiskrim","c"],["Sorok dalam poket","d"]]},
+   "b":{"e":["👩‍🏫","💵","👏"],"bg":"kelas","t":"Cikgu kata, “Jujurnya Amna!” Cikgu tanya siapa kehilangan duit. Haziq angkat tangan.","c":[["Tanya Haziq apa yang berlaku","e"]]},
+   "c":{"e":["🍦","😔","👦"],"bg":"taman","t":"Aiskrim itu manis, tetapi Amna nampak Haziq menangis. Dia hilang duit untuk makan.","c":[["Mengaku dan beritahu cikgu","f"]]},
+   "d":{"e":["😟","💓","👖"],"bg":"kelas","t":"Dada Amna berdebar. Dia tidak dapat fokus belajar. Duit itu bukan miliknya.","c":[["Serahkan kepada cikgu","b"]]},
+   "e":{"e":["👦","💵","😊"],"bg":"kelas","t":"Haziq kata, “Itu duit makan saya dan adik.” Dia sangat lega.","c":[["Ajak Haziq makan bersama","g"]]},
+   "f":{"e":["👩‍🏫","🤝","🐷"],"bg":"kelas","t":"Mengaku memang susah, tetapi Amna berani. Amna ganti duit itu daripada tabungnya.","c":[["Minta maaf kepada Haziq","g"]]},
+   "g":{"e":["👧","🍱","👦"],"bg":"taman","t":"Mereka makan bersama. Amna tahu: jujur membuat hati tenang.","end":"Kejujuran dan keberanian."}},
+   "ask":[
+    {"q":"Duit itu milik siapa?","a":"Haziq","x":["Amna","Kucing"],"w":"Itu duit makan Haziq dan adiknya."},
+    {"q":"Kenapa dada Amna berdebar semasa menyorok duit?","a":"Dia tahu itu salah","x":["Dia lapar","Dia baru berlari"],"w":"Hati kita memberi amaran apabila kita membuat sesuatu yang salah."}]}]},
+ {"id":"kh-exp-serap","topic":"kh.bantu","game":"experiment","title":"Lap Tumpahan Air","rounds":[
+  {"l":1,"kind":"experiment","app":"absorb","q":"Adakah ia menyerap air?","intro":"Air tertumpah di lantai! Kita uji bahan mana boleh mengelapnya.","outcomes":[["soak","💧 Menyerap"],["no","🚫 Tidak menyerap"]],"items":[["🧽","span","soak"],["🛍️","beg plastik","no"],["🧻","tisu dapur","soak"],["🥄","sudu besi","no"]],"ask":{"q":"Kenapa span baik untuk mengelap?","a":"Ada banyak lubang kecil","x":["Ia berat","Ia berkilat"],"w":"Air masuk dan tersimpan dalam lubang-lubang kecil span."}}]},
+ {"id":"kh-mem-guna","topic":"kh.bilik","game":"memory","title":"Objek dan Fungsinya","rounds":[
+  {"l":1,"kind":"memory","q":"Padankan objek dengan kegunaannya.","pairs":[["🧹 penyapu","menyapu"],["✂️ gunting","memotong"],["🔑 kunci","membuka pintu"],["⏰ jam","melihat masa"],["☂️ payung","berteduh hujan"],["🥄 sudu","menyuap nasi"],["🧺 bakul","isi baju kotor"],["🛏️ katil","tidur"]],"w":"Setiap objek ada fungsinya."}]}
+],
+"tasks":[
+ {"q":"Kemas katil Amna sendiri hari ini.","e":"🛏️"},
+ {"q":"Simpan semua mainan ke dalam kotak.","e":"🧸"},
+ {"q":"Susun beg sekolah untuk esok.","e":"🎒"},
+ {"q":"Tolong susun sudu dan pinggan sebelum makan.","e":"🍽️"},
+ {"q":"Lipat tiga helai baju.","e":"👚"},
+ {"q":"Siram satu pokok bersama keluarga.","e":"🪴"},
+ {"q":"Masukkan baju kotor ke dalam bakul.","e":"🧺"},
+ {"q":"Ucap terima kasih kepada seseorang hari ini.","e":"💌"},
+ {"q":"Asingkan satu barang untuk dikitar semula.","e":"♻️"},
+ {"q":"Masukkan wang ke dalam tabung.","e":"🐷"}
+]}

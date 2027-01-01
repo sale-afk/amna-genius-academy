@@ -1,0 +1,101 @@
+{
+"id":"ks","no":7,"name":"Pendidikan Kesihatan","nameEn":"Health","color":"#ff9a8b","icon":"ks",
+"topics":[
+ {"id":"ks.bersih","name":"Kebersihan Diri","icon":"🧼","bank":[
+  {"l":1,"q":"Bila kita mesti basuh tangan?","e":"🧼","a":"sebelum makan","x":["semasa tidur","tidak perlu"],"h":"Supaya kuman tidak masuk mulut.","w":"Basuh tangan sebelum makan dan selepas ke tandas."},
+  {"l":1,"q":"Kita mandi dengan air dan …","e":"🛁","a":"🧼 sabun","x":["🍯 madu","🥛 susu"],"h":"Ia berbuih.","w":"Sabun membantu membuang kotoran dan kuman."},
+  {"l":2,"q":"Semasa batuk, kita patut …","e":"😷","a":"tutup mulut dengan siku atau tisu","x":["batuk ke arah kawan","tutup telinga"],"h":"Jangan sebarkan kuman.","w":"Menutup mulut mengurangkan kuman tersebar."},
+  {"l":2,"q":"Berapa lama kita basuh tangan dengan sabun?","e":"🧼","a":"20 saat","x":["1 saat","1 jam"],"h":"Lebih kurang dua kali lagu Selamat Hari Lahir.","w":"Gosok sekurang-kurangnya 20 saat."},
+  {"l":3,"q":"Kuku yang panjang dan kotor patut …","e":"💅","a":"dipotong dan dibersihkan","x":["dibiarkan","digigit"],"h":"Kuman suka bersembunyi di bawah kuku.","w":"Potong kuku dengan bantuan orang dewasa."}
+ ]},
+ {"id":"ks.gigi","name":"Penjagaan Gigi","icon":"🦷","bank":[
+  {"l":1,"q":"Berapa kali sehari kita gosok gigi?","e":"🪥","a":"2 kali","x":["0 kali","sekali sebulan"],"h":"Pagi dan sebelum tidur.","w":"Gosok gigi pagi dan malam."},
+  {"l":1,"q":"Makanan mana baik untuk gigi?","e":"🦷","a":"🥕 lobak","x":["🍬 gula-gula","🍭 lolipop"],"h":"Yang tidak manis melekit.","w":"Sayur dan buah lebih baik daripada gula-gula."},
+  {"l":2,"q":"Apa yang boleh merosakkan gigi?","e":"🦷","a":"terlalu banyak gula","x":["minum air kosong","gosok gigi"],"h":"Kuman gigi suka benda manis.","w":"Kuman menukar gula menjadi asid yang merosakkan gigi."},
+  {"l":2,"q":"Siapa yang memeriksa gigi kita?","a":"👩‍⚕️ doktor gigi","x":["👨‍🍳 tukang masak","👨‍🚒 bomba"],"h":"Dia ada cermin kecil.","w":"Jumpa doktor gigi secara berkala."},
+  {"l":3,"q":"Berapa lama patut kita gosok gigi?","e":"🪥","a":"2 minit","x":["2 saat","2 jam"],"h":"Cukup untuk semua gigi.","w":"Dua minit cukup untuk membersihkan semua permukaan gigi."}
+ ]},
+ {"id":"ks.makan","name":"Pemakanan Seimbang","icon":"🥗","bank":[
+  {"l":1,"q":"Mana satu makanan sihat?","a":"🥦 brokoli","x":["🍭 gula-gula","🍟 kentang goreng"],"h":"Cari sayur.","w":"Sayur mengandungi vitamin dan serat."},
+  {"l":1,"q":"Minuman terbaik setiap hari ialah …","a":"💧 air kosong","x":["🥤 minuman bergas","🧃 air manis"],"h":"Tiada gula langsung.","w":"Badan kita perlukan air kosong."},
+  {"l":2,"q":"Ikan, telur dan ayam membantu badan …","e":"🐟🥚🍗","a":"membesar","x":["mengecil","berhenti bergerak"],"h":"Ia ada protein.","w":"Protein membina otot dan membantu kita membesar."},
+  {"l":2,"q":"Nasi dan roti memberi kita …","e":"🍚🍞","a":"tenaga","x":["warna rambut","bunyi"],"h":"Kita perlukan untuk berlari.","w":"Karbohidrat memberi tenaga."},
+  {"l":3,"q":"Pinggan Sihat Malaysia: suku, suku, separuh. Separuh pinggan ialah …","e":"🍽️","a":"🥬🍎 sayur dan buah","x":["🍗 ayam","🍚 nasi"],"h":"Yang berwarna-warni.","w":"Separuh sayur dan buah, suku nasi, suku ikan atau ayam."},
+  {"l":4,"q":"Kenapa sarapan penting?","e":"🍳","a":"memberi tenaga untuk belajar","x":["supaya cepat mengantuk","supaya lambat ke sekolah"],"h":"Sudah lama perut kosong sejak malam.","w":"Sarapan memberi tenaga supaya kita boleh fokus."}
+ ]},
+ {"id":"ks.senam","name":"Senaman","icon":"🤸","bank":[
+  {"l":1,"q":"Mana satu senaman?","a":"🏃‍♀️ berlari","x":["📺 menonton TV","😴 tidur"],"h":"Badan bergerak.","w":"Berlari menjadikan jantung dan otot kuat."},
+  {"l":1,"q":"Selepas bersenam, kita patut minum …","e":"💦","a":"💧 air kosong","x":["🍯 sirap pekat","tiada apa-apa"],"h":"Badan kita berpeluh.","w":"Air menggantikan peluh yang keluar."},
+  {"l":2,"q":"Sebelum bersenam, kita patut …","e":"🤸","a":"memanaskan badan","x":["tidur","makan banyak"],"h":"Regang perlahan-lahan.","w":"Memanaskan badan mengurangkan risiko cedera."},
+  {"l":2,"q":"Selepas berlari, jantung berdegup lebih …","e":"💓","a":"laju","x":["perlahan","senyap"],"h":"Letak tangan di dada.","w":"Jantung bekerja lebih kuat untuk menghantar darah."},
+  {"l":3,"q":"Kanak-kanak digalakkan aktif berapa lama setiap hari?","e":"⏱️","a":"60 minit","x":["1 minit","10 jam"],"h":"Sama dengan satu jam.","w":"Sekurang-kurangnya 60 minit sehari. Boleh dibahagi beberapa kali."}
+ ]},
+ {"id":"ks.tidur","name":"Tidur dan Rehat","icon":"😴","bank":[
+  {"l":1,"q":"Bila kita patut tidur?","e":"🌙","a":"waktu malam","x":["semasa belajar","semasa makan"],"h":"Langit gelap.","w":"Kita tidur pada waktu malam supaya segar esok."},
+  {"l":1,"q":"Kenapa kita perlu tidur?","e":"😴","a":"supaya badan berehat","x":["supaya lapar","supaya rambut biru"],"h":"Badan penat selepas bermain.","w":"Tidur memberi badan dan otak masa untuk berehat."},
+  {"l":2,"q":"Sebelum tidur, lebih baik kita …","e":"🛏️","a":"📖 membaca buku","x":["📱 main telefon lama-lama","🏃 berlari laju"],"h":"Aktiviti yang tenang.","w":"Cahaya skrin boleh membuat kita susah tidur."},
+  {"l":3,"q":"Kanak-kanak 7 tahun perlukan tidur lebih kurang …","e":"⏰","a":"9 hingga 12 jam","x":["2 jam","20 jam"],"h":"Lebih lama daripada orang dewasa.","w":"Kanak-kanak 6 hingga 12 tahun perlukan 9 hingga 12 jam tidur."}
+ ]},
+ {"id":"ks.emosi","name":"Mengenal Emosi","icon":"😊","bank":[
+  {"l":1,"q":"Dia rasa apa?","e":"😊","a":"gembira","x":["marah","sedih"],"h":"Tengok mulutnya.","w":"Dia senyum. Dia gembira."},
+  {"l":1,"q":"Dia rasa apa?","e":"😢","a":"sedih","x":["gembira","lapar"],"h":"Ada air mata.","w":"Dia menangis. Dia sedih."},
+  {"l":1,"q":"Dia rasa apa?","e":"😡","a":"marah","x":["mengantuk","gembira"],"h":"Mukanya merah.","w":"Semua orang pernah marah. Yang penting, kita bertenang."},
+  {"l":2,"q":"Amna rasa marah. Apa patut dibuat dahulu?","e":"😤","a":"tarik nafas dalam-dalam","x":["pukul kawan","baling barang"],"h":"Satu… dua… tiga… hembus.","w":"Menarik nafas membantu badan bertenang."},
+  {"l":2,"q":"Kawan sedih. Apa kata yang baik?","e":"😢","a":"Awak okey? Nak saya temankan?","x":["Jangan kacau saya!","Padan muka!"],"h":"Kata yang membuat dia rasa disayangi.","w":"Bertanya khabar menunjukkan kita peduli."},
+  {"l":3,"q":"Kita rasa sedih lama sangat. Kita patut …","e":"💬","a":"beritahu ibu, ayah atau cikgu","x":["simpan seorang diri","berhenti makan"],"h":"Orang dewasa boleh bantu.","w":"Bercerita kepada orang yang dipercayai membantu kita rasa lebih baik."}
+ ]},
+ {"id":"ks.selamat","name":"Keselamatan Diri","icon":"🛡️","bank":[
+  {"l":1,"q":"Lampu isyarat merah bermaksud …","e":"🚦","a":"berhenti","x":["jalan laju","menyanyi"],"h":"Merah = bahaya.","w":"Merah berhenti, hijau jalan."},
+  {"l":1,"q":"Dalam kereta, kita mesti pakai …","e":"🚗","a":"tali pinggang keledar","x":["topi pantai","kasut bola"],"h":"Klik!","w":"Tali pinggang keledar melindungi kita."},
+  {"l":2,"q":"Nombor kecemasan di Malaysia ialah …","e":"🚑","a":"999","x":["123","100"],"h":"Tiga nombor yang sama.","w":"999 untuk polis, ambulans dan bomba. Guna hanya semasa kecemasan."},
+  {"l":2,"q":"Orang tidak dikenali ajak naik kereta. Apa Amna buat?","e":"🚗","a":"Kata TIDAK, lari dan beritahu orang dewasa","x":["Ikut dia","Ambil gula-gulanya"],"h":"Ingat: TIDAK, LARI, BERITAHU.","w":"Jangan ikut orang tidak dikenali walaupun dia nampak baik."},
+  {"l":3,"q":"Amna terpisah daripada ibu di pasar raya. Siapa patut dicari?","e":"🏬","a":"pekerja kaunter atau pengawal","x":["sesiapa di luar","pergi ke kereta sendiri"],"h":"Cari orang yang pakai uniform.","w":"Tunggu di dalam dan minta pekerja membuat pengumuman."}
+ ]},
+ {"id":"ks.batas","name":"Batas Tubuh dan Mendapatkan Bantuan","icon":"✋","bank":[
+  {"l":1,"q":"Tubuh Amna milik siapa?","e":"👧","a":"milik Amna","x":["milik kawan","milik semua orang"],"h":"Amna yang jaga badan Amna.","w":"Tubuh kita milik kita. Kita boleh kata TIDAK."},
+  {"l":1,"q":"Kawan tidak mahu dipeluk. Apa patut kita buat?","e":"🤗","a":"hormat dan tidak peluk","x":["peluk juga","marah dia"],"h":"Dia pun ada batas tubuh.","w":"Kita tanya dahulu dan hormat jawapannya."},
+  {"l":2,"q":"Ada orang sentuh dan Amna rasa tidak selesa. Apa Amna buat?","e":"✋","a":"Kata TIDAK dan beritahu ibu atau ayah","x":["Diam sahaja","Simpan rahsia"],"h":"Ingat: TIDAK, LARI, BERITAHU.","w":"Itu bukan salah Amna. Beritahu orang dewasa yang dipercayai sampai ada yang membantu."},
+  {"l":2,"q":"Bahagian yang ditutup baju mandi ialah …","e":"🩱","a":"bahagian peribadi","x":["bahagian untuk ditunjuk","bahagian untuk bermain"],"h":"Kita tutup bahagian ini.","w":"Orang lain tidak boleh melihat atau menyentuhnya, kecuali untuk kebersihan atau rawatan dengan ibu atau ayah bersama."},
+  {"l":3,"q":"Orang suruh Amna simpan rahsia yang membuat Amna takut. Apa Amna buat?","e":"🤫","a":"Beritahu orang dewasa yang dipercayai","x":["Simpan selama-lamanya","Salahkan diri sendiri"],"h":"Rahsia yang menakutkan bukan rahsia yang baik.","w":"Rahsia yang membuat kita takut atau sedih mesti diberitahu."},
+  {"l":3,"q":"Jika orang pertama tidak percaya, Amna patut …","a":"beritahu orang dewasa lain","x":["berhenti bercerita","menangis seorang diri"],"h":"Terus minta tolong.","w":"Terus bercerita sehingga ada yang membantu. Talian Kasih 15999 juga boleh dihubungi."}
+ ]}
+],
+"activities":[
+ {"id":"ks-puzzle-langkah","topic":"ks.bersih","game":"puzzle","title":"Susun Langkah Sihat","rounds":[
+  {"l":1,"kind":"arrange","mode":"list","q":"Susun langkah basuh tangan.","tiles":["💧 basahkan","🧼 sabun dan gosok","🚿 bilas","🧻 keringkan"],"h":"Basah dahulu.","w":"Basahkan, sabun, bilas, keringkan."},
+  {"l":1,"kind":"arrange","mode":"word","q":"Susun huruf. Kita gosok setiap hari.","e":"🦷","say":"gigi","tiles":["G","I","G","I"],"h":"Mula dengan G.","w":"G-I-G-I, gigi."},
+  {"l":2,"kind":"arrange","mode":"list","q":"Susun rutin malam.","tiles":["🍽️ makan malam","🪥 gosok gigi","📖 baca buku","😴 tidur"],"h":"Gosok gigi selepas makan.","w":"Makan, gosok gigi, baca buku, tidur."},
+  {"l":3,"kind":"arrange","mode":"list","q":"Susun langkah apabila rasa marah.","tiles":["🛑 berhenti","🌬️ tarik nafas","💬 cerita perasaan","🤝 cari penyelesaian"],"h":"Berhenti dahulu!","w":"Berhenti, tarik nafas, cerita, kemudian selesaikan."}]},
+ {"id":"ks-voice-emosi","topic":"ks.emosi","game":"voice","title":"Sebut Perasaan","rounds":[
+  {"l":1,"kind":"voice","q":"Dia rasa apa?","e":"😊","a":"gembira","x":["sedih","marah"],"h":"Bermula dengan bunyi “gem”.","w":"Dia gembira."},
+  {"l":1,"kind":"voice","q":"Dia rasa apa?","e":"😢","a":"sedih","x":["gembira","takut"],"h":"Bermula dengan bunyi “se”.","w":"Dia sedih."},
+  {"l":1,"kind":"voice","q":"Dia rasa apa?","e":"😡","a":"marah","x":["malu","gembira"],"h":"Bermula dengan bunyi “ma”.","w":"Dia marah."},
+  {"l":2,"kind":"voice","q":"Dia rasa apa?","e":"😨","a":"takut","x":["gembira","mengantuk"],"h":"Bermula dengan bunyi “ta”.","w":"Dia takut."},
+  {"l":2,"kind":"voice","q":"Apa kita kata jika tidak selesa disentuh?","e":"✋","a":"tidak","x":["ya","boleh"],"alt":["tak","tak nak","jangan"],"h":"Sebut dengan kuat dan berani!","w":"TIDAK! Kita berhak berkata tidak."}]},
+ {"id":"ks-drag-makan","topic":"ks.makan","game":"drag","title":"Asingkan Kumpulan Makanan","rounds":[
+  {"l":1,"kind":"sort","q":"Selalu makan atau sekali-sekala?","bins":["💚 Selalu","🍭 Sekali-sekala"],"items":[["🥦 brokoli",0],["🍩 donat",1],["🍎 epal",0],["🍟 kentang goreng",1]],"h":"Banyak gula dan minyak = sekali-sekala.","w":"Sayur dan buah baik setiap hari."},
+  {"l":2,"kind":"sort","q":"Masukkan ke kumpulan makanan.","bins":["⚡ Tenaga","💪 Membesar","🌈 Sayur dan buah"],"items":[["🍚 nasi",0],["🐟 ikan",1],["🥬 sayur",2],["🍞 roti",0],["🥚 telur",1],["🍌 pisang",2]],"h":"Ikan dan telur ada protein.","w":"Karbohidrat beri tenaga, protein bantu membesar, sayur dan buah beri vitamin."},
+  {"l":2,"kind":"sort","q":"Selamat atau bahaya?","bins":["✅ Selamat","⚠️ Bahaya"],"items":[["🪖 pakai topi keledar",0],["🔌 sentuh soket elektrik",1],["🚸 lintas di lintasan",0],["🔥 main api",1]],"h":"Mana boleh buat kita cedera?","w":"Pilih tindakan yang melindungi badan kita."}]},
+ {"id":"ks-drag-badan","topic":"ks.batas","game":"drag","title":"Siapa Boleh Membantu","rounds":[
+  {"l":1,"kind":"sort","q":"Orang yang dipercayai atau tidak dikenali?","bins":["💞 Dipercayai","❓ Tidak dikenali"],"items":[["👩 ibu",0],["🧑 orang asing di taman",1],["👩‍🏫 cikgu",0],["🚗 pemandu tidak dikenali",1]],"h":"Siapa yang Amna dan ibu ayah kenal?","w":"Minta bantuan daripada orang yang dipercayai."},
+  {"l":2,"kind":"sort","q":"Kongsi rahsia ini dengan ibu ayah?","bins":["🎁 Kejutan gembira","🗣️ Mesti beritahu"],"items":[["🎂 parti hari jadi",0],["😨 rahsia yang menakutkan",1],["💌 kad untuk ibu",0],["🚫 orang sentuh badan saya",1]],"h":"Yang mana membuat kita rasa takut?","w":"Rahsia yang membuat kita takut mesti diberitahu segera."}]},
+ {"id":"ks-det-kuman","topic":"ks.bersih","game":"detective","title":"Cari Kuman Tersembunyi","rounds":[
+  {"l":1,"kind":"spot","q":"Cari 3 tempat yang perlu dibersihkan.","bg":"bilik","scene":[["🦠",22,58,10,"kuman di mainan"],["🛏️",52,62,22],["🧦",76,80,11,"stoking kotor"],["🍌",36,84,10,"sisa makanan"],["🖼️",50,20,14],["🪴",86,52,14]],"h":"Cari benda yang berbau atau kotor.","w":"Kuman suka tempat yang kotor.","ask":{"q":"Apa patut dibuat dengan stoking kotor?","a":"Masukkan dalam bakul baju kotor","x":["Pakai semula","Sorok bawah katil"],"w":"Basuh stoking supaya kuman tidak membiak."}},
+  {"l":2,"kind":"clue","q":"Siapa saya?","clues":["Saya ada bulu kecil yang lembut.","Saya ada pemegang.","Amna guna saya pagi dan malam untuk gigi."],"a":"🪥 berus gigi","x":["🧹 penyapu","🖌️ berus cat","🪮 sikat"],"h":"Gigi!","w":"Berus gigi membersihkan gigi kita."}]},
+ {"id":"ks-story-rakan","topic":"ks.emosi","game":"story","title":"Rakan Baharu yang Sedih","rounds":[
+  {"l":1,"kind":"story","q":"Rakan Baharu yang Sedih","start":"a","nodes":{
+   "a":{"e":["🏫","👧","😢"],"bg":"kelas","t":"Ada murid baharu bernama Lily. Dia duduk seorang diri waktu rehat. Apa Amna buat?","c":[["Senyum dan duduk bersamanya","b"],["Ketawakan dia","c"],["Terus bermain","d"]]},
+   "b":{"e":["👧","👧🏻","🍱"],"bg":"kelas","t":"Amna senyum. “Hai, saya Amna. Nak makan sama-sama?” Lily kata dia rindu kawan lamanya.","c":[["Dengar cerita Lily","e"],["Cakap “Jangan menangis!”","f"]]},
+   "c":{"e":["😭","👧🏻","💔"],"bg":"kelas","t":"Lily menangis lebih kuat. Kata-kata boleh melukakan hati. Amna rasa menyesal.","c":[["Minta maaf dengan ikhlas","b"]]},
+   "d":{"e":["⚽","👧","👀"],"bg":"taman","t":"Amna bermain, tetapi dia terus teringat Lily. “Kalau saya seorang diri, saya pun sedih.”","c":[["Pergi kepada Lily","b"]]},
+   "e":{"e":["💬","👧🏻","🙂"],"bg":"kelas","t":"Amna dengar dengan sabar. Lily mula senyum. “Terima kasih sebab dengar.”","c":[["Kenalkan dia kepada kawan lain","g"]]},
+   "f":{"e":["😶","👧🏻","💭"],"bg":"kelas","t":"Lily diam. Kadang-kadang orang perlu menangis dahulu. Mendengar lebih membantu daripada melarang.","c":[["Dengar cerita Lily","e"]]},
+   "g":{"e":["👧","👧🏻","👦"],"bg":"taman","t":"Mereka main bersama. Lily ada kawan baharu. Hati Amna rasa hangat.","end":"Empati: cuba rasa apa yang orang lain rasa."}},
+   "ask":[
+    {"q":"Kenapa Lily sedih?","a":"Rindu kawan lamanya","x":["Hilang kasut","Terlalu kenyang"],"w":"Lily murid baharu dan rindu kawan lamanya."},
+    {"q":"Apa yang paling membantu Lily?","a":"Amna mendengar","x":["Amna melarang","Amna ketawa"],"w":"Mendengar dengan sabar membuat orang rasa disayangi."}]}]},
+ {"id":"ks-exp-kuman","topic":"ks.bersih","game":"experiment","title":"Kuman dan Sabun","rounds":[
+  {"l":1,"kind":"experiment","app":"germs","q":"Banyak kuman tinggal atau sedikit?","intro":"Tiga tangan kotor. Setiap satu dibasuh dengan cara berbeza.","outcomes":[["few","✨ Sedikit kuman"],["many","🦠 Banyak kuman"]],"items":[["🧼","sabun selama 20 saat","few"],["💧","air sahaja, sekejap","many"],["🚫","tidak dibasuh","many"]],"ask":{"q":"Kenapa sabun penting?","a":"Sabun menanggalkan kuman","x":["Sabun memberi makan kuman","Sabun mewarna tangan"],"w":"Sabun menanggalkan minyak dan kuman supaya mudah dibilas."}}]},
+ {"id":"ks-mem-sihat","topic":"ks.senam","game":"memory","title":"Memori Alat Kebersihan","rounds":[
+  {"l":1,"kind":"memory","q":"Padankan alat dengan kegunaannya.","pairs":[["🪥 berus","🦷 gigi"],["🧼 sabun","🖐️ tangan"],["🧴 syampu","💇 rambut"],["🪖 topi keledar","🚲 basikal"],["🩹 plaster","🤕 luka"],["😴 tidur","🔋 tenaga"],["💧 air","😋 dahaga"],["👟 kasut sukan","🏃 berlari"]],"w":"Setiap alat membantu kita sihat dan selamat."}]}
+]}

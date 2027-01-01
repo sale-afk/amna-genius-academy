@@ -1,0 +1,4 @@
+{"activities":[
+ {"id":"x-build-roket","topic":"as.bumi","game":"build","title":"Bina Roket ke Bulan","rounds":[
+  {"l":1,"kind":"build","sim":"assemble","shape":"rocket","q":"Bina roket yang boleh sampai ke Bulan!","slots":[{"name":"Muncung","options":[["🔺","tajam",{"laju":2}],["🟦","rata",{"laju":0}]]},{"name":"Badan","options":[["🔩","logam ringan",{"kuat":3,"laju":1}],["🪨","batu",{"kuat":3,"laju":-2}],["📄","kertas",{"kuat":0,"laju":2}]]},{"name":"Enjin","options":[["🔥","enjin besar",{"laju":3}],["🕯️","lilin",{"laju":0}]]}],"need":{"kuat":2,"laju":5},"msgs":{"kuat":"Badan roket rosak! Perlu bahan lebih kuat.","laju":"Roket tidak cukup laju! Kurangkan berat atau guna enjin lebih kuat."},"test":"🌙","h":"Ringan tetapi kuat. Muncung tajam membelah udara.","w":"Roket perlu ringan, kuat dan enjin yang besar."}]}
+]}

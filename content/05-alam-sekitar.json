@@ -1,0 +1,117 @@
+{
+"id":"as","no":5,"name":"Alam Sekitar","nameEn":"Our World","color":"#6ccf70","icon":"as",
+"topics":[
+ {"id":"as.bumi","name":"Bumi dan Planet","icon":"🌍","bank":[
+  {"l":1,"q":"Kita tinggal di planet mana?","a":"🌍 Bumi","x":["🪐 Zuhal","🔴 Marikh"],"h":"Ia ada laut biru dan daratan.","w":"Kita tinggal di Bumi."},
+  {"l":1,"q":"Apa bentuk Bumi?","e":"🌍","a":"bulat macam bola","x":["bersegi","rata macam pinggan"],"h":"Tengok gambar glob.","w":"Bumi berbentuk sfera, hampir bulat macam bola."},
+  {"l":2,"q":"Bumi bergerak mengelilingi …","e":"🌍","a":"☀️ Matahari","x":["🌙 Bulan","⭐ bintang jauh"],"h":"Ia memberi kita cahaya siang.","w":"Bumi mengambil masa kira-kira setahun untuk mengelilingi Matahari."},
+  {"l":2,"q":"Apa yang mengelilingi Bumi?","a":"🌙 Bulan","x":["☀️ Matahari","🪐 Zuhal"],"h":"Kita nampak pada waktu malam.","w":"Bulan mengelilingi Bumi."},
+  {"l":3,"q":"Planet mana terkenal dengan gelang yang besar?","a":"🪐 Zuhal","x":["🌍 Bumi","🔴 Marikh"],"h":"Cari gambar yang ada gelang.","w":"Zuhal mempunyai gelang ais dan batu yang cantik."},
+  {"l":3,"q":"Berapa planet dalam Sistem Suria?","a":"8","x":["5","12"],"h":"Lebih daripada 7.","w":"Ada 8 planet: Utarid, Zuhrah, Bumi, Marikh, Musytari, Zuhal, Uranus dan Neptun."},
+  {"l":4,"q":"Planet paling dekat dengan Matahari ialah …","e":"☀️","a":"Utarid","x":["Bumi","Neptun"],"h":"Namanya bermula dengan U.","w":"Utarid paling dekat dengan Matahari."}
+ ]},
+ {"id":"as.cuaca","name":"Cuaca","icon":"⛅","bank":[
+  {"l":1,"q":"Cuaca apa ini?","e":"🌧️","a":"hujan","x":["cerah","berangin"],"h":"Ada titisan air.","w":"Air turun dari awan. Itu hujan."},
+  {"l":1,"q":"Cuaca cerah dan panas. Apa patut dipakai?","e":"☀️","a":"👒 topi","x":["🧤 sarung tangan tebal","🧣 mafla"],"h":"Lindungi kepala daripada panas.","w":"Topi melindungi kepala daripada panas matahari."},
+  {"l":2,"q":"Awan gelap menutup langit. Apa mungkin berlaku?","e":"☁️","a":"hujan akan turun","x":["salji di Malaysia","malam terus tiba"],"h":"Awan gelap penuh dengan air.","w":"Awan gelap mengandungi banyak titisan air."},
+  {"l":2,"q":"Ada kilat dan guruh. Apa patut kita buat?","e":"⛈️","a":"masuk ke dalam rumah","x":["main di padang","berteduh bawah pokok"],"h":"Cari tempat paling selamat.","w":"Kilat bahaya. Pokok tinggi boleh disambar kilat."},
+  {"l":3,"q":"Pelangi selalu muncul apabila ada …","e":"🌈","a":"cahaya matahari dan titisan hujan","x":["bulan dan bintang","pasir dan batu"],"h":"Selepas hujan, matahari keluar.","w":"Titisan air membiaskan cahaya matahari menjadi banyak warna."},
+  {"l":3,"q":"Malaysia selalunya panas dan lembap. Malaysia ada musim salji?","e":"🇲🇾","a":"Tidak","x":["Ya, setiap bulan","Ya, setiap Jumaat"],"h":"Pernahkah Amna nampak salji di rumah?","w":"Malaysia beriklim tropika. Ia panas dan banyak hujan."}
+ ]},
+ {"id":"as.siang","name":"Siang dan Malam","icon":"🌗","bank":[
+  {"l":1,"q":"Bila kita nampak Matahari?","e":"☀️","a":"waktu siang","x":["waktu malam","tidak pernah"],"h":"Langit terang.","w":"Matahari kelihatan pada waktu siang."},
+  {"l":1,"q":"Apa yang selalu kita nampak pada waktu malam?","a":"⭐ bintang","x":["☀️ matahari","🌈 pelangi"],"h":"Kelip-kelip!","w":"Langit malam gelap, jadi bintang kelihatan."},
+  {"l":2,"q":"Haiwan mana aktif pada waktu malam?","a":"🦉 burung hantu","x":["🐔 ayam","🦋 rama-rama"],"h":"Matanya besar dan bulat.","w":"Burung hantu mencari makanan pada waktu malam."},
+  {"l":3,"q":"Siang dan malam berlaku kerana Bumi …","e":"🌍","a":"berputar","x":["berhenti","mengecil"],"h":"Macam gasing.","w":"Bumi berputar. Bahagian yang menghadap Matahari ialah siang."},
+  {"l":3,"q":"Berapa jam dalam sehari semalam?","e":"🕛","a":"24 jam","x":["10 jam","60 jam"],"h":"Dua pusingan jam 12.","w":"12 + 12 = 24 jam."},
+  {"l":4,"q":"Di Malaysia waktu siang. Di sebelah bertentangan Bumi ialah …","e":"🌏","a":"malam","x":["siang juga","tiada masa"],"h":"Bahagian itu membelakangi Matahari.","w":"Bahagian yang membelakangi Matahari gelap, jadi di sana malam."}
+ ]},
+ {"id":"as.laut","name":"Laut dan Sungai","icon":"🌊","bank":[
+  {"l":1,"q":"Air laut rasanya …","e":"🌊","a":"masin","x":["manis","pedas"],"h":"Garam datang dari laut.","w":"Air laut mengandungi garam."},
+  {"l":1,"q":"Haiwan mana tinggal di laut?","a":"🐙 sotong kurita","x":["🐄 lembu","🐒 monyet"],"h":"Ia ada lapan lengan.","w":"Sotong kurita hidup di dalam laut."},
+  {"l":2,"q":"Air sungai akhirnya mengalir ke mana?","e":"🏞️","a":"laut","x":["bulan","gunung"],"h":"Air mengalir ke tempat rendah.","w":"Air sungai mengalir dari tempat tinggi ke laut."},
+  {"l":2,"q":"Kita patut buang sampah di mana?","e":"🗑️","a":"tong sampah","x":["sungai","longkang"],"h":"Ikan tidak suka sampah.","w":"Sampah di sungai mencemarkan air dan membahayakan haiwan."},
+  {"l":3,"q":"Kenapa beg plastik di laut bahaya?","e":"🐢","a":"penyu boleh termakan","x":["laut jadi manis","ikan jadi besar"],"h":"Plastik nampak macam obor-obor.","w":"Penyu boleh tersalah sangka plastik ialah makanan."},
+  {"l":3,"q":"Sebelum mandi di sungai, kita mesti …","e":"🏊","a":"ada orang dewasa bersama","x":["pergi seorang diri","terjun terus"],"h":"Keselamatan dahulu.","w":"Arus sungai boleh menjadi deras. Mesti ada orang dewasa."}
+ ]},
+ {"id":"as.hutan","name":"Hutan dan Habitat","icon":"🌴","bank":[
+  {"l":1,"q":"Siapa tinggal di hutan?","e":"🌳","a":"🐅 harimau","x":["🐬 lumba-lumba","🐧 penguin"],"h":"Ia ada belang.","w":"Harimau Malaya tinggal di hutan Malaysia."},
+  {"l":1,"q":"Pokok memberi kita …","e":"🌳","a":"udara yang segar","x":["bateri","kereta"],"h":"Tarik nafas… segar!","w":"Pokok mengeluarkan oksigen yang kita perlukan."},
+  {"l":2,"q":"Habitat bermaksud …","a":"tempat tinggal haiwan","x":["makanan haiwan","nama haiwan"],"h":"Hutan ialah habitat monyet.","w":"Habitat ialah tempat haiwan dan tumbuhan hidup."},
+  {"l":2,"q":"Bunga paling besar di dunia ada di hutan Malaysia. Namanya …","e":"🌺","a":"Rafflesia","x":["ros","melur"],"h":"Namanya bermula dengan R.","w":"Rafflesia boleh didapati di beberapa hutan di Malaysia."},
+  {"l":3,"q":"Apa jadi kepada haiwan jika hutan ditebang?","e":"🪓","a":"hilang rumah","x":["dapat rumah baharu terus","jadi lebih besar"],"h":"Hutan ialah rumah mereka.","w":"Tanpa hutan, haiwan hilang rumah dan makanan."},
+  {"l":4,"q":"Apa cara baik menjaga hutan?","a":"menanam pokok","x":["membakar sampah","menebang semua pokok"],"h":"Tambah, bukan kurangkan.","w":"Menanam pokok membantu haiwan dan menyegarkan udara."}
+ ]},
+ {"id":"as.negara","name":"Negara dan Bendera","icon":"🚩","bank":[
+  {"l":1,"q":"Bendera negara mana ini?","v":{"t":"flag","code":"my"},"a":"Malaysia","x":["Jepun","Thailand"],"h":"Ada bulan, bintang dan jalur.","w":"Ini Jalur Gemilang, bendera Malaysia."},
+  {"l":1,"q":"Apa nama bendera Malaysia?","v":{"t":"flag","code":"my"},"a":"Jalur Gemilang","x":["Bunga Raya","Negaraku"],"h":"Ada banyak jalur.","w":"Bendera kita bernama Jalur Gemilang."},
+  {"l":2,"q":"Bendera negara mana ini?","v":{"t":"flag","code":"jp"},"a":"Jepun","x":["Malaysia","Indonesia"],"h":"Bulatan merah macam matahari.","w":"Bendera Jepun ada bulatan merah di tengah."},
+  {"l":2,"q":"Bendera negara mana ini?","v":{"t":"flag","code":"id"},"a":"Indonesia","x":["Jepun","Thailand"],"h":"Merah di atas, putih di bawah.","w":"Bendera Indonesia merah dan putih."},
+  {"l":2,"q":"Berapa jalur pada bendera Malaysia?","v":{"t":"flag","code":"my"},"a":"14","x":["10","20"],"h":"Kira jalur merah dan putih.","w":"14 jalur sama lebar: 7 merah dan 7 putih."},
+  {"l":3,"q":"Bendera negara mana ini?","v":{"t":"flag","code":"th"},"a":"Thailand","x":["Indonesia","Jepun"],"h":"Merah, putih, biru, putih, merah.","w":"Thailand terletak di utara Semenanjung Malaysia."},
+  {"l":3,"q":"Bunga kebangsaan Malaysia ialah …","e":"🌺","a":"Bunga Raya","x":["Bunga Matahari","Bunga Tulip"],"h":"Warnanya merah, ada lima kelopak.","w":"Bunga Raya ialah bunga kebangsaan kita."},
+  {"l":4,"q":"Lagu kebangsaan Malaysia ialah …","e":"🎶","a":"Negaraku","x":["Rasa Sayang","Jalur Gemilang"],"h":"Kita berdiri tegak semasa menyanyikannya.","w":"Lagu kebangsaan kita ialah Negaraku."}
+ ]},
+ {"id":"as.peta","name":"Peta Malaysia","icon":"🗺️","bank":[
+  {"l":1,"q":"Ibu negara Malaysia ialah …","v":{"t":"map","on":["KL"]},"a":"Kuala Lumpur","x":["Jakarta","Tokyo"],"h":"Ada Menara Berkembar.","w":"Kuala Lumpur ialah ibu negara Malaysia."},
+  {"l":1,"q":"Negeri yang menyala ini ialah …","v":{"t":"map","on":["JHR"]},"a":"Johor","x":["Perlis","Sabah"],"h":"Di hujung selatan Semenanjung.","w":"Johor terletak di selatan Semenanjung Malaysia."},
+  {"l":2,"q":"Negeri paling kecil di Malaysia ialah …","v":{"t":"map","on":["PLS"]},"a":"Perlis","x":["Sarawak","Pahang"],"h":"Di utara sekali.","w":"Perlis ialah negeri paling kecil."},
+  {"l":2,"q":"Negeri paling besar di Malaysia ialah …","v":{"t":"map","on":["SWK"]},"a":"Sarawak","x":["Melaka","Perlis"],"h":"Terletak di Borneo.","w":"Sarawak ialah negeri paling besar."},
+  {"l":3,"q":"Malaysia ada berapa negeri?","v":{"t":"map","on":[]},"a":"13","x":["10","20"],"h":"Lebih daripada 12.","w":"Ada 13 negeri dan 3 Wilayah Persekutuan."},
+  {"l":3,"q":"Gunung Kinabalu terletak di …","v":{"t":"map","on":["SBH"]},"a":"Sabah","x":["Johor","Kedah"],"h":"Tengok negeri yang menyala.","w":"Gunung Kinabalu di Sabah ialah gunung tertinggi di Malaysia."},
+  {"l":4,"q":"Dua negeri di Borneo ialah Sarawak dan …","v":{"t":"map","on":["SBH","SWK"]},"a":"Sabah","x":["Perak","Kelantan"],"h":"Kedua-dua negeri menyala.","w":"Sabah dan Sarawak terletak di Pulau Borneo."}
+ ]},
+ {"id":"as.kitar","name":"Kitar Semula","icon":"♻️","bank":[
+  {"l":1,"q":"Apa maksud tanda ini?","e":"♻️","a":"kitar semula","x":["berhenti","jalan raya"],"h":"Anak panah berpusing.","w":"Tanda ini bermaksud bahan boleh diproses dan digunakan lagi."},
+  {"l":1,"q":"Kertas masuk tong warna apa?","e":"📰","a":"🔵 biru","x":["🟠 jingga","🟤 coklat"],"h":"Warna langit.","w":"Biru untuk kertas. Coklat untuk kaca. Jingga untuk plastik dan tin aluminium."},
+  {"l":2,"q":"Botol kaca masuk tong warna apa?","e":"🍾","a":"🟤 coklat","x":["🔵 biru","🟠 jingga"],"h":"Warna tanah.","w":"Coklat untuk kaca."},
+  {"l":2,"q":"Botol plastik masuk tong warna apa?","e":"🧴","a":"🟠 jingga","x":["🔵 biru","🟤 coklat"],"h":"Warna buah oren.","w":"Jingga untuk plastik dan tin aluminium."},
+  {"l":3,"q":"Apa cara menjimatkan kertas?","e":"📄","a":"guna kedua-dua muka","x":["koyak dan buang","guna satu titik sahaja"],"h":"Kertas ada depan dan belakang.","w":"Guna kedua-dua muka kertas supaya kurang sampah."},
+  {"l":3,"q":"Botol lama boleh dijadikan …","e":"🍼","a":"pasu bunga","x":["makanan","awan"],"h":"Fikir kreatif: guna semula!","w":"Guna semula bermaksud memberi fungsi baharu kepada barang lama."}
+ ]}
+],
+"activities":[
+ {"id":"as-puzzle-alam","topic":"as.siang","game":"puzzle","title":"Susun Urutan Alam","rounds":[
+  {"l":1,"kind":"arrange","mode":"list","q":"Susun daripada pagi ke malam.","tiles":["🌅 pagi","☀️ tengah hari","🌇 petang","🌙 malam"],"h":"Matahari terbit dahulu.","w":"Pagi, tengah hari, petang, malam."},
+  {"l":1,"kind":"arrange","mode":"word","q":"Susun huruf. Planet kita.","e":"🌍","say":"bumi","tiles":["B","U","M","I"],"h":"Mula dengan B.","w":"B-U-M-I, Bumi."},
+  {"l":2,"kind":"arrange","mode":"list","q":"Susun daripada kecil ke besar.","tiles":["🏠 rumah","🏙️ bandar","🇲🇾 negara","🌍 Bumi"],"h":"Rumah ada di dalam bandar.","w":"Rumah ada di bandar. Bandar ada di negara. Negara ada di Bumi."},
+  {"l":2,"kind":"arrange","mode":"list","q":"Susun bagaimana hujan terjadi.","tiles":["☀️ matahari panaskan air","💨 air jadi wap","☁️ wap jadi awan","🌧️ hujan turun"],"h":"Mula dengan matahari.","w":"Ini dipanggil kitaran air."},
+  {"l":3,"kind":"arrange","mode":"word","q":"Susun huruf. Banyak pokok di sini.","e":"🌳🌳","say":"hutan","tiles":["H","U","T","A","N"],"h":"Mula dengan H.","w":"H-U-T-A-N, hutan."}]},
+ {"id":"as-voice-alam","topic":"as.cuaca","game":"voice","title":"Sebut Nama Alam","rounds":[
+  {"l":1,"kind":"voice","q":"Apa ini?","e":"🌧️","a":"hujan","x":["api","batu"],"h":"Bermula dengan bunyi “hu”.","w":"Ini hujan."},
+  {"l":1,"kind":"voice","q":"Apa ini?","e":"🌙","a":"bulan","x":["laut","pokok"],"h":"Bermula dengan bunyi “bu”.","w":"Ini bulan."},
+  {"l":1,"kind":"voice","q":"Apa ini?","e":"🌈","a":"pelangi","x":["awan","gunung"],"h":"Bermula dengan bunyi “pe”.","w":"Ini pelangi."},
+  {"l":2,"kind":"voice","q":"Apa ini?","e":"⛰️","a":"gunung","x":["sungai","pantai"],"h":"Bermula dengan bunyi “gu”.","w":"Ini gunung."},
+  {"l":2,"kind":"voice","q":"Negara kita bernama …","v":{"t":"flag","code":"my"},"a":"Malaysia","x":["Jepun","Thailand"],"h":"Bermula dengan bunyi “ma”.","w":"Negara kita Malaysia."}]},
+ {"id":"as-drag-habitat","topic":"as.hutan","game":"drag","title":"Haiwan Pulang ke Habitat","rounds":[
+  {"l":1,"kind":"sort","q":"Bawa haiwan pulang ke habitatnya.","bins":["🌊 Laut","🌳 Hutan"],"items":[["🐠 ikan",0],["🐒 monyet",1],["🐙 sotong kurita",0],["🐅 harimau",1]],"h":"Siapa yang berenang?","w":"Ikan dan sotong kurita di laut. Monyet dan harimau di hutan."},
+  {"l":2,"kind":"sort","q":"Bawa haiwan pulang ke habitatnya.","bins":["🏜️ Padang pasir","🧊 Kutub","🌳 Hutan"],"items":[["🐫 unta",0],["🐧 penguin",1],["🦧 orang utan",2],["🦂 kala jengking",0],["🐻‍❄️ beruang kutub",1],["🦜 burung kakak tua",2]],"h":"Siapa suka sejuk? Siapa tahan panas?","w":"Badan setiap haiwan sesuai dengan tempat tinggalnya."}]},
+ {"id":"as-drag-kitar","topic":"as.kitar","game":"drag","title":"Asingkan Bahan Kitar Semula","rounds":[
+  {"l":1,"kind":"sort","q":"Masukkan ke tong yang betul.","bins":["🔵 Kertas","🟠 Plastik dan tin"],"items":[["📰 surat khabar",0],["🧴 botol plastik",1],["📦 kotak",0],["🥫 tin",1]],"h":"Kertas mudah dikoyak. Plastik dan tin tidak.","w":"Biru untuk kertas. Jingga untuk plastik dan tin aluminium."},
+  {"l":2,"kind":"sort","q":"Masukkan ke tong yang betul.","bins":["🔵 Kertas","🟤 Kaca","🟠 Plastik dan tin"],"items":[["📓 buku lama",0],["🍾 botol kaca",1],["🥤 cawan plastik",2],["✉️ sampul surat",0],["🫙 balang kaca",1],["🥫 tin",2]],"h":"Kaca boleh pecah. Hati-hati!","w":"Biru kertas, coklat kaca, jingga plastik dan tin aluminium."},
+  {"l":3,"kind":"sort","q":"Baik atau tidak baik untuk alam?","bins":["💚 Baik","🚫 Tidak baik"],"items":[["🌱 tanam pokok",0],["🔥 bakar sampah",1],["🛍️ bawa beg sendiri",0],["🚰 biar air terbuka",1],["💡 tutup lampu",0],["🗑️ buang sampah ke sungai",1]],"h":"Adakah ia menjimatkan atau mengotorkan?","w":"Jimat air dan elektrik, kurangkan sampah, tanam pokok."}]},
+ {"id":"as-det-beza","topic":"as.laut","game":"detective","title":"Cari Lima Perbezaan","rounds":[
+  {"l":1,"kind":"diff","q":"Cari 3 perbezaan.","bg":"laut","scene":[["☀️",15,14,11],["⛵",62,28,15],["🐠",25,62,11],["🐙",55,70,13],["🐚",82,86,9],["🌴",88,30,16]],"changes":[[0,"🌙"],[2,"🦀"],[4,""]],"h":"Tengok langit, kemudian tengok dasar laut.","w":"Detektif yang baik membandingkan satu bahagian pada satu masa."},
+  {"l":2,"kind":"diff","q":"Cari 5 perbezaan.","bg":"taman","scene":[["☁️",18,14,13],["🦋",42,30,9],["🌳",82,42,24],["🐇",28,72,12],["🌷",50,80,10],["🍄",68,84,9],["🐦",62,16,9],["🏡",16,46,18]],"changes":[[0,"🌈"],[1,"🐝"],[3,"🐿️"],[5,""],[4,"🌻"]],"h":"Mula dari kiri atas.","w":"Lima perbezaan ditemui dengan memerhati secara teratur."}]},
+ {"id":"as-det-sungai","topic":"as.laut","game":"detective","title":"Siapa Kotorkan Sungai?","rounds":[
+  {"l":1,"kind":"spot","q":"Cari 3 sampah di sungai.","bg":"sungai","scene":[["🐟",30,62,10],["🥤",55,58,9,"cawan plastik"],["🌳",14,28,22],["🛍️",74,68,10,"beg plastik"],["🦆",44,76,10],["🥫",20,82,9,"tin"],["🌳",86,26,22]],"h":"Cari benda yang dibuat oleh manusia.","w":"Sampah mencemarkan sungai.","ask":{"q":"Kenapa sampah di sungai bahaya?","a":"Haiwan boleh sakit","x":["Sungai jadi cantik","Ikan suka plastik"],"w":"Haiwan boleh termakan atau tersangkut pada sampah."}},
+  {"l":3,"kind":"clue","q":"Di mana harta karun disembunyikan?","clues":["Tempat ini ada banyak air.","Airnya masin.","Ada pasir di tepinya."],"a":"🏖️ pantai","x":["🏔️ gunung","🌳 hutan","🏙️ bandar"],"h":"Air masin ialah air laut.","w":"Pantai ada pasir dan air laut yang masin."}]},
+ {"id":"as-build-banjir","topic":"as.cuaca","game":"build","title":"Rumah Tahan Banjir","rounds":[
+  {"l":1,"kind":"build","sim":"assemble","shape":"house","q":"Hujan lebat akan datang. Bina rumah yang tahan banjir!","slots":[{"name":"Tapak","options":[["🪵","tiang tinggi",{"tinggi":3,"kuat":1}],["🧱","atas tanah",{"tinggi":0,"kuat":2}]]},{"name":"Dinding","options":[["🧱","bata",{"kuat":3,"kering":1}],["📄","kertas",{"kuat":0,"kering":0}],["🪵","kayu",{"kuat":2,"kering":1}]]},{"name":"Bumbung","options":[["🟥","genting",{"kering":3}],["📄","kertas",{"kering":0}]]}],"need":{"tinggi":2,"kuat":3,"kering":3},"msgs":{"tinggi":"Air masuk ke dalam rumah! Rumah perlu lebih tinggi.","kuat":"Dinding bergoyang! Perlu bahan lebih kuat.","kering":"Air hujan menitis ke dalam! Perlu bahan kalis air."},"test":"🌧️","h":"Rumah kampung selalu ada tiang tinggi. Kenapa ya?","w":"Tiang tinggi mengelakkan air. Bahan kalis air menjadikan rumah kering."}]},
+ {"id":"as-story-sungai","topic":"as.kitar","game":"story","title":"Selamatkan Sungai","rounds":[
+  {"l":1,"kind":"story","q":"Selamatkan Sungai","start":"a","nodes":{
+   "a":{"e":["🏞️","🥤","🐟"],"bg":"sungai","t":"Amna sekeluarga berkelah di tepi sungai. Ada banyak sampah. Ikan nampak lemah. Apa Amna buat?","c":[["Ajak keluarga kutip sampah","b"],["Biarkan sahaja","c"],["Tambah bungkusan makanannya","d"]]},
+   "b":{"e":["🧤","🗑️","👨‍👩‍👧"],"bg":"sungai","t":"Ayah beri sarung tangan. Mereka kutip sampah bersama. Apa patut dibuat dengan botol plastik?","c":[["Asingkan untuk kitar semula","e"],["Bakar di tepi sungai","f"]]},
+   "c":{"e":["😟","🐟","🥫"],"bg":"sungai","t":"Seekor ikan tersangkut pada plastik. Amna rasa kasihan. Masih sempat untuk membantu!","c":[["Ajak keluarga kutip sampah","b"]]},
+   "d":{"e":["🍬","💧","🐢"],"bg":"sungai","t":"Bungkusan hanyut ke arah kura-kura. Hampir termakan! Amna belajar: satu sampah pun boleh membahayakan.","c":[["Kutip semula dan bersihkan","b"]]},
+   "e":{"e":["♻️","👧","💡"],"bg":"taman","t":"Amna ada idea! Botol lama dijadikan pasu bunga. Kawan-kawan juga mahu sertai.","c":[["Buat kumpulan Kawan Sungai","g"]]},
+   "f":{"e":["🔥","💨","😷"],"bg":"sungai","t":"Ayah kata asap plastik berbahaya untuk kita. Kitar semula lebih baik.","c":[["Asingkan untuk kitar semula","e"]]},
+   "g":{"e":["🐟","🌈","👧"],"bg":"sungai","t":"Sebulan kemudian, air sungai lebih jernih. Ikan berenang riang. Kawan Sungai berjaya!","end":"Tanggungjawab dan kerjasama."}},
+   "ask":[
+    {"q":"Apa masalah di sungai itu?","a":"Banyak sampah","x":["Tiada pokok","Terlalu sejuk"],"w":"Sampah mencemarkan sungai dan menyusahkan haiwan."},
+    {"q":"Kenapa tidak boleh bakar plastik?","a":"Asapnya berbahaya","x":["Plastik sedap","Api berwarna biru"],"w":"Asap plastik mengandungi bahan yang berbahaya untuk kita."}]}]},
+ {"id":"as-exp-kitaranair","topic":"as.cuaca","game":"experiment","title":"Kitaran Air","rounds":[
+  {"l":1,"kind":"experiment","app":"water","q":"Apa berlaku seterusnya?","intro":"Kita perhatikan perjalanan setitis air.","outcomes":[["up","⬆️ Air naik"],["down","⬇️ Air turun"]],"items":[["☀️","Matahari memanaskan laut","up"],["☁️","Awan menjadi berat","down"],["🌄","Hujan jatuh di atas gunung","down"]],"ask":{"q":"Dari mana datangnya air hujan?","a":"Air laut dan sungai yang naik jadi wap","x":["Dari kedai","Dari dalam batu"],"w":"Air menjadi wap, wap jadi awan, awan jadi hujan. Ia berulang-ulang."}}]},
+ {"id":"as-mem-alam","topic":"as.negara","game":"memory","title":"Memori Alam Kita","rounds":[
+  {"l":1,"kind":"memory","q":"Padankan haiwan dengan rumahnya.","pairs":[["🐝 lebah","🍯 sarang lebah"],["🐦 burung","🪺 sarang"],["🐠 ikan","🌊 laut"],["🐄 lembu","🏡 ladang"],["🐫 unta","🏜️ padang pasir"],["🐧 penguin","🧊 ais"],["🐒 monyet","🌴 hutan"],["🕷️ labah-labah","🕸️ jaring"]],"w":"Setiap haiwan ada tempat tinggal yang sesuai."}]}
+]}

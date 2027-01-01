@@ -1,0 +1,81 @@
+{
+"id":"bm","no":1,"name":"Bahasa Melayu","nameEn":"Malay Language","color":"#ff8fb8","icon":"bm",
+"topics":[
+ {"id":"bm.huruf","name":"Huruf Besar dan Kecil","icon":"🔤","gen":["letterCase"]},
+ {"id":"bm.bunyi","name":"Bunyi Huruf","icon":"🔊","gen":["firstLetterMs"]},
+ {"id":"bm.suku","name":"Suku Kata","icon":"👏","gen":["syllable","syllableCount"]},
+ {"id":"bm.eja","name":"Mengeja Perkataan","icon":"🐱","gen":["pictureWordMs","spellMs"]},
+ {"id":"bm.baca","name":"Membaca Ayat","icon":"📖","bank":[
+  {"l":1,"q":"Ini bola. Gambar mana betul?","a":"⚽","x":["📖","🍎"],"h":"Baca perkataan akhir: bo-la.","w":"Ayat itu kata “bola”. Jadi kita pilih gambar bola."},
+  {"l":1,"q":"Saya suka susu. Apa yang saya suka?","a":"🥛 susu","x":["🍞 roti","🍚 nasi"],"h":"Cari perkataan selepas “suka”.","w":"Saya suka… susu!"},
+  {"l":1,"q":"Ali ada kucing. Siapa ada kucing?","e":"🐱","a":"Ali","x":["Abu","Ana"],"h":"Nama ada di awal ayat.","w":"Ayat bermula dengan nama Ali."},
+  {"l":2,"q":"Ibu beli ikan di pasar. Di mana ibu beli ikan?","e":"🐟","a":"di pasar","x":["di sekolah","di rumah"],"h":"Cari perkataan “di”.","w":"Ayat itu kata “di pasar”."},
+  {"l":2,"q":"Kakak baca buku di katil. Apa kakak buat?","a":"📖 baca buku","x":["🍚 makan nasi","⚽ main bola"],"h":"Apa ada selepas “Kakak”?","w":"Kakak baca buku."},
+  {"l":2,"q":"Adik minum air. Adik sedang …","e":"🥤","a":"minum","x":["tidur","lari"],"h":"Tengok gambar. Ada cawan!","w":"Air itu diminum."},
+  {"l":3,"q":"Pagi ini hujan lebat. Amna pakai payung. Kenapa Amna pakai payung?","e":"☔","a":"sebab hujan","x":["sebab panas","sebab malam"],"h":"Baca ayat pertama semula.","w":"Hujan lebat, jadi Amna pakai payung supaya tidak basah."},
+  {"l":3,"q":"Ayah siram pokok bunga setiap petang. Bila ayah siram pokok?","e":"🌸","a":"setiap petang","x":["setiap pagi","setiap malam"],"h":"Cari perkataan tentang masa.","w":"Ayat itu kata “setiap petang”."},
+  {"l":4,"q":"Walaupun penat, Siti tetap tolong nenek. Siti seorang yang …","e":"👵","a":"rajin","x":["malas","garang"],"h":"Siti tolong orang walaupun penat.","w":"Orang yang suka menolong walaupun penat ialah orang yang rajin."}
+ ]},
+ {"id":"bm.bina","name":"Membina Ayat","icon":"🧱","bank":[
+  {"l":1,"kind":"arrange","mode":"sentence","q":"Susun ayat ini.","e":"🍎","tiles":["Saya","makan","epal."],"h":"Mula dengan siapa: Saya…","w":"Saya + makan + epal. Siapa, buat apa, benda apa."},
+  {"l":1,"kind":"arrange","mode":"sentence","q":"Susun ayat ini.","e":"📖","tiles":["Ali","baca","buku."],"h":"Mula dengan nama orang.","w":"Ali + baca + buku."},
+  {"l":1,"kind":"arrange","mode":"sentence","q":"Susun ayat ini.","e":"🐱","tiles":["Ini","kucing","saya."],"h":"Mula dengan “Ini”.","w":"Ini + kucing + saya."},
+  {"l":2,"kind":"arrange","mode":"sentence","q":"Susun ayat ini.","e":"🏫","tiles":["Kami","pergi","ke","sekolah."],"h":"Siapa yang pergi? Kami…","w":"Kami + pergi + ke + sekolah."},
+  {"l":2,"kind":"arrange","mode":"sentence","q":"Susun ayat ini.","e":"🍚","tiles":["Ibu","masak","nasi","goreng."],"h":"Siapa yang masak?","w":"Ibu + masak + nasi + goreng."},
+  {"l":2,"kind":"arrange","mode":"sentence","q":"Susun ayat ini.","e":"🐦","tiles":["Burung","itu","terbang","tinggi."],"h":"Haiwan apa yang terbang?","w":"Burung + itu + terbang + tinggi."},
+  {"l":3,"kind":"arrange","mode":"sentence","q":"Susun ayat ini.","e":"🌸","tiles":["Kakak","siram","pokok","bunga","merah."],"h":"Kakak buat apa?","w":"Kakak + siram + pokok + bunga + merah."},
+  {"l":4,"kind":"arrange","mode":"sentence","q":"Susun ayat ini.","e":"🚌","tiles":["Ayah","menunggu","bas","di","tepi","jalan."],"h":"Siapa dahulu, kemudian tempat di akhir.","w":"Ayah + menunggu + bas + di + tepi + jalan."},
+  {"l":5,"kind":"arrange","mode":"sentence","q":"Susun ayat ini.","e":"☔","tiles":["Amna","pakai","payung","kerana","hujan","lebat."],"h":"Sebab ada selepas “kerana”.","w":"Amna + pakai + payung + kerana + hujan + lebat."}
+ ]},
+ {"id":"bm.faham","name":"Pemahaman Cerita","icon":"🧸","bank":[
+  {"l":1,"q":"Mimi ialah kucing putih. Mimi suka ikan. Apa warna Mimi?","e":"🐈","a":"putih","x":["hitam","oren"],"h":"Baca ayat pertama.","w":"“Mimi ialah kucing putih.”"},
+  {"l":1,"q":"Mimi ialah kucing putih. Mimi suka ikan. Apa Mimi suka?","e":"🐈","a":"🐟 ikan","x":["🥕 lobak","🍞 roti"],"h":"Baca ayat kedua.","w":"“Mimi suka ikan.”"},
+  {"l":2,"q":"Hari ini Ahad. Amna dan ayah pergi ke taman. Mereka main layang-layang. Ke mana mereka pergi?","e":"🪁","a":"ke taman","x":["ke kedai","ke sekolah"],"h":"Cari perkataan “pergi ke”.","w":"Amna dan ayah pergi ke taman."},
+  {"l":2,"q":"Hari ini Ahad. Amna dan ayah pergi ke taman. Mereka main layang-layang. Dengan siapa Amna pergi?","e":"🪁","a":"ayah","x":["nenek","cikgu"],"h":"Amna dan …","w":"Amna pergi dengan ayah."},
+  {"l":3,"q":"Abu jatuh. Lututnya luka. Lina beri plaster kepada Abu. Abu senyum semula. Kenapa Abu senyum?","e":"🩹","a":"Lina tolong dia","x":["Dia jatuh lagi","Dia hilang buku"],"h":"Apa Lina buat?","w":"Lina beri plaster. Abu rasa gembira kerana ditolong."},
+  {"l":3,"q":"Pokok di rumah nenek layu. Amna siram pokok setiap hari. Selepas seminggu, pokok itu segar. Apa yang buat pokok segar?","e":"🪴","a":"Amna siram pokok","x":["Nenek potong pokok","Pokok dicat hijau"],"h":"Apa Amna buat setiap hari?","w":"Pokok perlukan air. Siraman Amna buat pokok segar."},
+  {"l":4,"q":"Rina simpan satu kuih. Adiknya lapar. Rina beri separuh kuih kepada adik. Apa sikap Rina?","e":"🍪","a":"suka berkongsi","x":["kedekut","pemarah"],"h":"Rina beri separuh kepada adik.","w":"Rina berkongsi makanan walaupun hanya ada satu."}
+ ]},
+ {"id":"bm.tatabahasa","name":"Tatabahasa Asas","icon":"✏️","bank":[
+  {"l":1,"q":"Huruf besar digunakan untuk nama orang. Mana betul?","a":"Amna","x":["amna","aMNA"],"h":"Tengok huruf pertama.","w":"Nama orang bermula dengan huruf besar: Amna."},
+  {"l":1,"q":"Adik sedang … nasi.","e":"🍚","a":"makan","x":["tidur","baca"],"h":"Apa kita buat dengan nasi?","w":"Kita makan nasi. “Makan” ialah kata kerja."},
+  {"l":2,"q":"Se… kucing. Pilih penjodoh bilangan.","e":"🐱","a":"seekor","x":["sebuah","sebatang"],"h":"Kucing ialah haiwan.","w":"Untuk haiwan, kita guna “ekor”: seekor kucing."},
+  {"l":2,"q":"Se… pensel. Pilih penjodoh bilangan.","e":"✏️","a":"sebatang","x":["seekor","seorang"],"h":"Pensel panjang macam batang.","w":"Untuk benda panjang, kita guna “batang”: sebatang pensel."},
+  {"l":2,"q":"Se… cikgu. Pilih penjodoh bilangan.","e":"👩‍🏫","a":"seorang","x":["seekor","sebuah"],"h":"Cikgu ialah manusia.","w":"Untuk manusia, kita guna “orang”: seorang cikgu."},
+  {"l":3,"q":"Gajah itu besar. Semut itu …","e":"🐜","a":"kecil","x":["tinggi","panjang"],"h":"Cari lawan bagi “besar”.","w":"Lawan besar ialah kecil."},
+  {"l":3,"q":"Tanda apa di akhir ayat ini? “Siapa nama awak”","a":"? (tanda soal)","x":[". (noktah)",", (koma)"],"h":"Ayat ini bertanya.","w":"Ayat yang bertanya diakhiri dengan tanda soal."},
+  {"l":4,"q":"Mana satu kata nama?","a":"kerusi","x":["lari","cantik"],"h":"Kata nama ialah nama benda, orang atau tempat.","w":"Kerusi ialah nama benda. Lari ialah perbuatan. Cantik ialah sifat."},
+  {"l":4,"q":"Buku itu ada … atas meja.","e":"📚","a":"di","x":["ke","dari"],"h":"Buku itu tidak bergerak.","w":"“Di” untuk tempat. “Ke” untuk arah. “Dari” untuk asal."}
+ ]}
+],
+"activities":[
+ {"id":"bm-puzzle-eja","topic":"bm.eja","game":"puzzle","title":"Susun Huruf","gen":"spellMs"},
+ {"id":"bm-puzzle-suku","topic":"bm.suku","game":"puzzle","title":"Cantum Suku Kata","gen":"syllable"},
+ {"id":"bm-puzzle-ayat","topic":"bm.bina","game":"puzzle","title":"Susun Ayat","from":"bm.bina"},
+ {"id":"bm-voice-sebut","topic":"bm.eja","game":"voice","title":"Sebut Nama Gambar","gen":"voiceMs"},
+ {"id":"bm-drag-gambar","topic":"bm.eja","game":"drag","title":"Padan Perkataan dan Gambar","gen":"dragWordMs"},
+ {"id":"bm-drag-huruf","topic":"bm.huruf","game":"drag","title":"Huruf Besar Cari Huruf Kecil","gen":"dragCase"},
+ {"id":"bm-det-ejaan","topic":"bm.tatabahasa","game":"detective","title":"Detektif Ejaan","rounds":[
+  {"l":1,"kind":"words","q":"Cari ejaan yang salah.","e":"🐱","tokens":["Kucig","itu","comel."],"wrong":0,"fix":"Kucing","h":"Tengok nama haiwan.","w":"Ejaan betul ialah K-U-C-I-N-G."},
+  {"l":1,"kind":"words","q":"Cari ejaan yang salah.","e":"📖","tokens":["Saya","baca","bku."],"wrong":2,"fix":"buku.","h":"Sebut nama benda itu: bu-ku.","w":"Bu-ku ada dua huruf u: B-U-K-U."},
+  {"l":2,"kind":"words","q":"Cari perkataan yang patut guna huruf besar.","tokens":["Kawan","saya","bernama","siti."],"wrong":3,"fix":"Siti.","h":"Mana satu nama orang?","w":"Nama orang mesti bermula dengan huruf besar."},
+  {"l":2,"kind":"words","q":"Cari ejaan yang salah.","e":"🏫","tokens":["Ali","pergi","ke","sekola."],"wrong":3,"fix":"sekolah.","h":"Dengar bunyi akhir: se-ko-lah.","w":"Sekolah berakhir dengan huruf h."},
+  {"l":3,"kind":"words","q":"Cari perkataan yang salah.","e":"🐘","tokens":["Sebuah","gajah","minum","air."],"wrong":0,"fix":"Seekor","h":"Gajah ialah haiwan.","w":"Untuk haiwan kita guna seekor."},
+  {"l":4,"kind":"words","q":"Cari perkataan yang salah.","e":"🚌","tokens":["Bas","itu","pergi","di","bandar."],"wrong":3,"fix":"ke","h":"Bas itu bergerak ke satu arah.","w":"Untuk arah, kita guna “ke”."}]},
+ {"id":"bm-story-kucing","topic":"bm.faham","game":"story","title":"Anak Kucing Lapar","rounds":[
+  {"l":1,"kind":"story","q":"Anak Kucing Lapar","start":"a","nodes":{
+   "a":{"e":["🏡","🐈","👧"],"bg":"taman","t":"Amna nampak seekor anak kucing di tepi pagar. Ia kurus dan lapar. Apa Amna patut buat?","c":[["Minta bantuan ibu atau ayah","b"],["Tinggalkan anak kucing itu","c"],["Takutkan anak kucing itu","d"]]},
+   "b":{"e":["👩","👧","🐈"],"bg":"taman","t":"Ibu datang. Ibu kata, “Bagus, Amna cari ibu dahulu.” Apa patut mereka beri?","c":[["Air bersih dan makanan kucing","e"],["Coklat Amna","f"]]},
+   "c":{"e":["👧","🌧️","🐈"],"bg":"hujan","t":"Amna berjalan pulang. Hujan turun. Amna dengar “meow…” yang perlahan. Hati Amna rasa risau.","c":[["Patah balik dan panggil ibu","b"]]},
+   "d":{"e":["🐈","💨","🌳"],"bg":"taman","t":"Anak kucing terkejut dan lari bawah pokok. Ia menggigil. Haiwan boleh rasa takut, sama macam kita.","c":[["Minta maaf dan panggil ibu","b"]]},
+   "e":{"e":["🐈","🥣","💕"],"bg":"rumah","t":"Anak kucing makan sampai kenyang. Ia tidur lena. Ibu kata mereka akan cari pemiliknya.","c":[["Lukis poster cari pemilik","g"],["Simpan senyap-senyap","h"]]},
+   "f":{"e":["🍫","🚫","🐈"],"bg":"rumah","t":"Ibu cepat-cepat tahan. “Coklat bahaya untuk kucing. Kita semak dahulu sebelum beri.” Sekarang Amna tahu!","c":[["Beri makanan kucing","e"]]},
+   "h":{"e":["👦","😢","🏠"],"bg":"rumah","t":"Di rumah sebelah, Adam menangis. Kucingnya hilang. Amna tahu apa yang jujur untuk dibuat.","c":[["Beritahu Adam","g"]]},
+   "g":{"e":["👦","🐈","👧"],"bg":"taman","t":"Adam jumpa kucingnya semula! “Terima kasih, Amna!” Amna rasa bangga kerana dia baik hati dan jujur.","end":"Empati, jujur dan minta bantuan orang dewasa."}},
+   "ask":[
+    {"q":"Kenapa anak kucing itu perlukan bantuan?","a":"Ia lapar","x":["Ia nak main","Ia nak ke sekolah"],"w":"Anak kucing itu kurus dan lapar."},
+    {"q":"Siapa yang Amna patut minta bantuan?","a":"Ibu atau ayah","x":["Tiada sesiapa","Orang tidak dikenali"],"w":"Orang dewasa yang dipercayai boleh bantu kita dengan selamat."},
+    {"q":"Nilai apa yang Amna tunjukkan?","a":"Baik hati","x":["Pemarah","Malas"],"w":"Amna bantu haiwan yang lapar. Itu baik hati."}]}]},
+ {"id":"bm-mem-kes","topic":"bm.huruf","game":"memory","title":"Memori Huruf Besar Kecil","gen":"memCase"},
+ {"id":"bm-mem-gambar","topic":"bm.eja","game":"memory","title":"Memori Gambar dan Perkataan","gen":"memPicMs"}
+]}

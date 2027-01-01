@@ -1,0 +1,45 @@
+{
+"id":"mt","no":3,"name":"Matematik","nameEn":"Mathematics","color":"#b794f6","icon":"mt",
+"topics":[
+ {"id":"mt.nombor","name":"Mengenal Nombor","icon":"🔢","gen":["number"]},
+ {"id":"mt.kira","name":"Mengira Objek","icon":"🍓","gen":["count"]},
+ {"id":"mt.susun","name":"Susunan Nombor","icon":"🪜","gen":["sequence","compare"]},
+ {"id":"mt.tambahtolak","name":"Tambah dan Tolak","icon":"➕","gen":["addsub"]},
+ {"id":"mt.darabbahagi","name":"Darab dan Bahagi","icon":"✖️","gen":["muldiv"]},
+ {"id":"mt.sifir","name":"Sifir Interaktif","icon":"🎯","gen":["table"]},
+ {"id":"mt.wang","name":"Wang Malaysia","icon":"💵","gen":["money"]},
+ {"id":"mt.masa","name":"Masa dan Jam","icon":"🕒","gen":["clock"]},
+ {"id":"mt.ukur","name":"Ukuran dan Bentuk","icon":"📐","gen":["measure","shape"]},
+ {"id":"mt.masalah","name":"Penyelesaian Masalah","icon":"🧠","gen":["problem"]}
+],
+"activities":[
+ {"id":"mt-puzzle-nombor","topic":"mt.susun","game":"puzzle","title":"Susun Nombor","gen":"arrangeNumbers"},
+ {"id":"mt-voice-kira","topic":"mt.kira","game":"voice","title":"Kira dan Sebut","gen":"voiceCount"},
+ {"id":"mt-drag-kuantiti","topic":"mt.kira","game":"drag","title":"Nombor dan Jumlah Objek","gen":"dragQty"},
+ {"id":"mt-drag-bentuk","topic":"mt.ukur","game":"drag","title":"Asingkan Bentuk","rounds":[
+  {"l":1,"kind":"sort","q":"Bulat atau bersegi?","bins":["⚪ Bulat","⬜ Bersegi"],"items":[["⚽ bola",0],["🎁 kotak",1],["🍪 biskut",0],["🖼️ bingkai",1]],"h":"Ada bucu atau tidak?","w":"Benda bulat tiada bucu. Benda bersegi ada bucu."},
+  {"l":2,"kind":"sort","q":"Berat atau ringan?","bins":["🐘 Berat","🪶 Ringan"],"items":[["🚗 kereta",0],["🍃 daun",1],["🛋️ sofa",0],["🎈 belon",1]],"h":"Boleh Amna angkat dengan satu tangan?","w":"Kereta dan sofa berat. Daun dan belon ringan."},
+  {"l":2,"kind":"sort","q":"Nombor genap atau ganjil?","bins":["👯 Genap","🧍 Ganjil"],"items":[["2",0],["5",1],["8",0],["7",1],["10",0],["3",1]],"h":"Genap boleh dibuat pasangan.","w":"2, 8 dan 10 boleh dibahagi dua sama banyak."},
+  {"l":3,"kind":"sort","q":"Kurang daripada 50 atau lebih?","bins":["⬇️ Kurang 50","⬆️ Lebih 50"],"items":[["23",0],["71",1],["49",0],["88",1],["15",0],["64",1]],"h":"Tengok angka puluh.","w":"Jika angka puluh 5 atau lebih, nombor itu besar."}]},
+ {"id":"mt-det-hilang","topic":"mt.susun","game":"detective","title":"Nombor yang Hilang","gen":"missing"},
+ {"id":"mt-det-misteri","topic":"mt.masalah","game":"detective","title":"Misteri Nombor Rahsia","gen":"mystery"},
+ {"id":"mt-build-menara","topic":"mt.ukur","game":"build","title":"Bina Menara Tinggi","rounds":[
+  {"l":1,"kind":"build","sim":"tower","q":"Bina menara setinggi 3 tingkat yang tahan angin.","goal":3,"wind":2,"h":"Letak blok lebar di bawah.","w":"Tapak lebar di bawah, blok kecil di atas. Menara jadi stabil."},
+  {"l":2,"kind":"build","sim":"tower","q":"Bina menara 4 tingkat untuk sarang burung.","goal":4,"wind":3,"h":"Blok berat di bawah, blok ringan di atas.","w":"Blok bawah mesti lebar dan kuat untuk menahan berat di atas."},
+  {"l":3,"kind":"build","sim":"tower","q":"Bina menara 5 tingkat. Angin kuat datang!","goal":5,"wind":4,"h":"Setiap tingkat jangan lebih lebar daripada tingkat bawahnya.","w":"Lebar di bawah, kecil di atas, bahan kuat di tapak."}]},
+ {"id":"mt-story-kuih","topic":"mt.masalah","game":"story","title":"Kedai Kuih Amna","rounds":[
+  {"l":1,"kind":"story","q":"Kedai Kuih Amna","start":"a","nodes":{
+   "a":{"e":["🏪","🧁","👧"],"bg":"rumah","t":"Amna tolong nenek jual kuih. Ada 6 kuih di dulang. Dua orang kawan datang. Mereka mahu sama banyak.","c":[["Beri 3 kuih setiap orang","b"],["Beri 5 kepada Ali, 1 kepada Mei","c"]]},
+   "b":{"e":["👦","🧁","👧"],"bg":"rumah","t":"6 dibahagi 2 ialah 3. Ali dan Mei sama-sama gembira. Ali bayar dengan RM5. Harga kuihnya RM3.","c":[["Beri baki RM2","d"],["Simpan semua wang","e"]]},
+   "c":{"e":["👦","😕","👧"],"bg":"rumah","t":"Mei sedih. “Kenapa saya dapat satu sahaja?” Amna kira semula: 6 kuih, 2 orang.","c":[["Bahagi sama banyak","b"]]},
+   "d":{"e":["💵","👵","👏"],"bg":"rumah","t":"5 tolak 3 ialah 2. Ali terima baki RM2. Nenek bangga kerana Amna jujur dan pandai mengira.","end":"Adil, jujur dan teliti mengira."},
+   "e":{"e":["👦","❓","💵"],"bg":"rumah","t":"Ali tanya, “Baki saya mana?” Amna kira: RM5 tolak RM3. Masih ada RM2 milik Ali.","c":[["Pulangkan RM2 dan minta maaf","d"]]}},
+   "ask":[
+    {"q":"6 kuih dikongsi 2 orang. Seorang dapat berapa?","e":"🧁🧁🧁🧁🧁🧁","a":"3","x":["2","6"],"w":"Bahagi satu-satu: 3 untuk Ali, 3 untuk Mei."},
+    {"q":"Bayar RM5. Harga RM3. Baki berapa?","a":"RM2","x":["RM8","RM3"],"w":"5 − 3 = 2."},
+    {"q":"Kenapa Amna pulangkan baki?","a":"Sebab itu jujur","x":["Sebab dia takut","Sebab dia penat"],"w":"Baki itu milik Ali. Memulangkannya ialah perbuatan jujur."}]}]},
+ {"id":"mt-exp-timbang","topic":"mt.ukur","game":"experiment","title":"Makmal Timbang","rounds":[
+  {"l":1,"kind":"experiment","app":"balance","q":"Mana lebih berat daripada sebiji epal?","intro":"Kita letak setiap benda di penimbang. Sebelah lagi ada epal 🍎.","outcomes":[["berat","⬇️ Lebih berat"],["ringan","⬆️ Lebih ringan"]],"items":[["🍉","tembikai","berat"],["🪶","bulu","ringan"],["🎈","belon","ringan"],["🧱","bata","berat"]],"ask":{"q":"Belon besar tetapi ringan. Apa maksudnya?","a":"Benda besar tidak semestinya berat","x":["Semua benda besar berat","Belon dibuat daripada besi"],"w":"Saiz dan berat ialah dua perkara berbeza. Belon penuh dengan udara yang ringan."}}]},
+ {"id":"mt-mem-math","topic":"mt.tambahtolak","game":"memory","title":"Memori Soalan dan Jawapan","gen":"memMath"},
+ {"id":"mt-mem-qty","topic":"mt.kira","game":"memory","title":"Memori Nombor dan Kuantiti","gen":"memQty"}
+]}
